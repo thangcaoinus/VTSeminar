@@ -219,7 +219,7 @@
       ]
     },
     "https://seminar.math.vt.edu/geom-top/": {
-      "hash": "3695d63b3873997c2300258be77fddaca8f670b836ebb872919a8162f2ff6b3e",
+      "hash": "f98919e6e8b61f07f7b85441c9d8e9fcb85c3202737904bd927f5644ca0ed4b4",
       "talks": [
         {
           "title": "Many geometric structures can be described as algebras for a suitable monad",
@@ -232,39 +232,40 @@
               "monads",
               "ultrafilters",
               "logarithmic geometry",
-              "Eilenberg-Moore categories"
+              "Kleisli categories"
             ],
-            "one_line_context": "The speaker explores how various geometric structures and logarithmic maps can be framed as algebras and Kleisli morphisms for monads.",
+            "one_line_context": "The speaker explains how various geometric structures and logarithmic maps can be described as algebras and morphisms for suitable monads.",
             "ai_generated": true
           },
-          "abstract": "Many geometric structures can be described as algebras for a suitable monad. E.g., compact Hausdorff spaces are exactly the algebras for the ultrafilter monad on sets. I will explain this point of view through several concrete examples, starting with free abelian groups and rings, and then discussing ultrafilters, Eilenberg--Moore categories, and Kleisli categories. The emphasis will be on examples rather than category theory. The main application is in logarithmic geometry. I will explain how logarithmic maps can be realized as Kleisli morphisms for a natural monad built from Olsson's logarithmic stack. This leads to a functorial tropicalization construction for logarithmic schemes, recovering the usual fans of toric varieties and toroidal embeddings while remaining functorial for arbitrary logarithmic maps. (This talk is meant to be accessible to graduate students)",
+          "abstract": "Many geometric structures can be described as \\emph{algebras} for a suitable monad. E.g., compact Hausdorff spaces are exactly the algebras for the ultrafilter monad on sets.  I will explain this point of view through several concrete examples, starting with free abelian groups and rings, and then discussing ultrafilters, Eilenberg--Moore categories, and Kleisli categories. The emphasis will be on examples rather than category theory.  The main application is in logarithmic geometry. I will explain how logarithmic maps can be realized as Kleisli morphisms for a natural monad built from Olsson's logarithmic stack. This leads to a functorial tropicalization construction for logarithmic schemes, recovering the usual fans of toric varieties and toroidal embeddings while remaining functorial for arbitrary logarithmic maps. (This talk is meant to be accessible to graduate students)",
           "affiliation": "VT",
           "datetime_end": "2023-09-22T17:00:00",
           "datetime_start": "2023-09-22T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Leo Herr"
         },
         {
-          "title": "Brill--Noether theory studies linear systems on an algebraic curve",
+          "title": "Brill--Noether theory of curves on K3 surfaces",
           "annotations": {
             "prerequisites": [
               "algebraic geometry",
               "algebraic curves"
             ],
             "related_concepts": [
+              "Brill-Noether theory",
               "K3 surfaces",
               "vector bundles",
               "Giesker-Petri loci"
             ],
-            "one_line_context": "This talk surveys recent developments in the Brill--Noether theory of curves on K3 surfaces and related vector bundles.",
+            "one_line_context": "The speaker surveys recent results on the refined Brill-Noether theory of curves on K3 surfaces and related unstable vector bundles.",
             "ai_generated": true
           },
-          "abstract": "Brill--Noether theory studies linear systems on an algebraic curve. K3 surfaces have been central in Brill--Noether theory since Lazarfeld's proof of the Brill--Noether theorem, which describes the linear series on a general curve of genus $g$. In this talk, we'll survey some recent results concerning the Brill--Noether theory of curves on K3 surfaces. Specifically, we'll discuss a refined Brill--Noether theory, which aims to understand the linear series on curves with a given Brill--Noether special linear series, and related unstable vector bundles on K3 surfaces with applications to the dimensions of components of Giesker--Petri loci in \\mathcal{M}_g, parameterizing curves admitting a linear series with non-injective Petri map.",
+          "abstract": "Brill--Noether theory studies linear systems on an algebraic curve. K3 surfaces have been central in Brill--Noether theory since Lazarfeld's proof of the Brill--Noether theorem, which describes the linear series on a general curve of genus $g$. In this talk, we'll survey some recent results concerning the Brill--Noether theory of curves on K3 surfaces. Specifically, we'll discuss a refined Brill--Noether theory, which aims to understand the linear series on curves with a given Brill--Noether special linear series, and related unstable vector bundles on K3 surfaces with applications to the dimensions of components of Giesker--Petri loci in $\\mathcal{M}_g$, parameterizing curves admitting a linear series with non-injective Petri map.",
           "affiliation": "OSU (Ohio State)",
           "datetime_end": "2023-10-06T17:00:00",
           "datetime_start": "2023-10-06T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Richard Haburcak"
         },
@@ -273,21 +274,22 @@
           "annotations": {
             "prerequisites": [
               "arithmetic geometry",
-              "moduli stacks"
+              "algebraic stacks"
             ],
             "related_concepts": [
+              "moduli stacks",
               "arithmetic statistics",
-              "twisted stable maps",
+              "heights on stacks",
               "vector bundles on curves"
             ],
-            "one_line_context": "The speaker presents a moduli-theoretic construction for heights on stacks over function fields to study arithmetic counting problems.",
+            "one_line_context": "The speaker presents a moduli-theoretic approach to heights on stacks over function fields to study arithmetic counting problems.",
             "ai_generated": true
           },
           "abstract": "Many counting problems in arithmetic statistics can be formulated as counting points of bounded height on moduli stacks over global fields. Ellenberg, Satriano, and Zureick-Brown introduced a theory of heights on stacks that provides a common framework for studying these problems. In this talk, I will present a moduli-theoretic approach to heights on stacks over function fields, inspired by Abramovich and Vistoli’s theory of twisted stable maps. The idea is to construct moduli spaces parametrizing points of fixed height, translating arithmetic counting problems into questions about the geometry of these spaces. I will describe this construction for a suitable class of stacks and outline an approach to more general stacks that is closely related to the geometry of the moduli space of vector bundles on a curve. This is based on joint work with Park and Satriano.",
           "affiliation": "UMD",
           "datetime_end": "2023-10-13T17:00:00",
           "datetime_start": "2023-10-13T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Dori Bejleri"
         },
@@ -296,45 +298,46 @@
           "annotations": {
             "prerequisites": [
               "algebraic geometry",
-              "algebraic surfaces"
+              "hyperbolic geometry"
             ],
             "related_concepts": [
-              "hyperbolic geometry",
               "K3 surfaces",
+              "rational surfaces",
+              "automorphism groups",
               "log Calabi-Yau surfaces"
             ],
-            "one_line_context": "The speaker provides examples of rational surfaces whose automorphism groups are not commensurable with an arithmetic group.",
+            "one_line_context": "The speaker gives examples of rational surfaces whose automorphism groups are not commensurable with an arithmetic group.",
             "ai_generated": true
           },
           "abstract": "In [Algebraic surfaces and hyperbolic geometry, Cambridge University Press, 2012], Totaro gave examples of a K3 surface such that its automorphism group is not commensurable with an arithmetic group, answering a question of Mazur. We give examples of rational surfaces with the same property. Our examples Y are log Calabi-Yau surfaces, i.e., there is a reduced normal crossing divisor D in Y such that K_Y+D=0. This is joint work with Sebastián Torres.",
           "affiliation": "Princeton",
           "datetime_end": "2023-10-20T17:00:00",
           "datetime_start": "2023-10-20T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Jennifer Li"
         },
         {
-          "title": "The geometric Tevelev degrees of projective space",
+          "title": "Geometric Tevelev degrees of projective space",
           "annotations": {
             "prerequisites": [
               "algebraic geometry",
-              "enumerative geometry"
+              "Gromov-Witten theory"
             ],
             "related_concepts": [
-              "Gromov-Witten theory",
+              "Tevelev degrees",
               "Schubert calculus",
-              "matroid theory",
+              "Grassmannians",
               "RSK correspondence"
             ],
-            "one_line_context": "This talk explains a calculation of geometric Tevelev degrees of projective space using Schubert calculus and combinatorial tools.",
+            "one_line_context": "The speaker discusses a complete calculation of the geometric Tevelev degrees of projective space using Schubert calculus and matroid theory.",
             "ai_generated": true
           },
           "abstract": "The geometric Tevelev degrees of projective space enumerate general, pointed curves with fixed complex structure interpolating through the maximal number of points in P^r. The study of the corresponding virtual invariants goes back to the beginning of Gromov-Witten theory in the 1990s, whereas the closely related problem of enumerating linear series on general curves goes back even earlier, to the 19th century. We explain a complete calculation of the geometric Tevelev degrees of projective space in terms of Schubert calculus, which interpolates between both of these worlds. The final answer involves torus orbit closures on Grassmannians, which are fundamental objects in matroid theory. Recent work with Saskia Solotko expresses the invariants alternatively in terms of combinatorics of words, via the RSK correspondence.",
           "affiliation": "Washington University St. Louis",
           "datetime_end": "2023-10-27T17:00:00",
           "datetime_start": "2023-10-27T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Carl Lian"
         },
@@ -343,70 +346,86 @@
           "annotations": {
             "prerequisites": [
               "algebraic geometry",
-              "Riemann-Roch theorem",
-              "graph theory"
+              "cohomology"
             ],
             "related_concepts": [
               "tropical geometry",
-              "Serre duality",
-              "metric graphs"
+              "Riemann-Roch theorem",
+              "metric graphs",
+              "Serre duality"
             ],
-            "one_line_context": "The speaker introduces K-tropical curves to provide a cohomological approach to the tropical Riemann-Roch theorem.",
+            "one_line_context": "The speaker introduces K-tropical curves to develop a cohomological approach to the tropical Riemann-Roch theorem.",
             "ai_generated": true
           },
           "abstract": "The classical Riemann–Roch theorem for algebraic curves relates the geometry of divisors to the cohomology of line bundles. A tropical analogue of this theorem was established by Baker and Norine for finite graphs and subsequently extended to metric graphs. However, unlike its algebraic counterpart, tropical Riemann–Roch has traditionally been proved using combinatorial methods rather than via cohomology. In this talk, I will introduce K-tropical curves, which are metric graphs equipped with a sheaf of rings arising from K-affine structures. These algebraic structures allow us to develop analogues of line bundles and their cohomology in the tropical setting. I will explain how this framework leads to a version of Serre duality and a cohomological approach to the tropical Riemann–Roch theorem. This is joint work with Joe Rabinoff.",
           "affiliation": "Duke",
           "datetime_end": "2023-11-10T17:00:00",
           "datetime_start": "2023-11-10T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Soham Karwa"
         },
         {
-          "title": "Talk TBD",
+          "title": "A crash course in mirror symmetry",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [],
-            "one_line_context": "This is a placeholder for an upcoming seminar talk.",
+            "prerequisites": [
+              "calculus",
+              "differential equations"
+            ],
+            "related_concepts": [
+              "mirror symmetry",
+              "Calabi-Yau varieties",
+              "Gromov-Witten invariants",
+              "quantum Serre duality"
+            ],
+            "one_line_context": "The speaker gives a crash course on mirror symmetry and explains how quantum Serre duality computes Gromov-Witten invariants.",
             "ai_generated": true
           },
-          "abstract": null,
+          "abstract": "Mirror symmetry famously relates certain spaces that appear very different, yet encode the same mathematical information through \"mirror images\" on each side. What can be very technical and hard calculations on one, such as counting curves on a Calabi-Yau variety, may become comparatively elementary calculations involving period integrals and differential equations on the other. In this talk, I will give a crash course in some of the ideas, philosophy, and calculations underlying mirror symmetry, with an emphasis on explicit examples. In particular, we will see how quantum Serre duality, in the form developed by Iritani, Mann, and Mignon, allows us to simultaneously compute genus-zero Gromov–Witten invariants of certain Calabi–Yau varieties, including the famous quintic threefold, and their closely related \"local\" counterparts through so-called \"twisted invariants\". Mirror symmetry is the natural context by which to understand these relationships. No prior knowledge of mirror symmetry will be assumed. Much of the computational content will be accessible to advanced undergraduates and graduate students comfortable with solving linear differential equations using power series and the inverse function theorem from calculus 101. Based on recent joint work with Irit Huq-Kuruvilla (arXiv:2611.13126).",
           "affiliation": "VT",
           "datetime_end": "2023-11-17T17:00:00",
           "datetime_start": "2023-11-17T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Michael Schultz"
         },
         {
-          "title": "Talk TBD",
+          "title": "Geometry of doubling spaces on abelian varieties",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [],
-            "one_line_context": "This is a placeholder for an upcoming seminar talk.",
+            "prerequisites": [
+              "differential geometry",
+              "complex geometry"
+            ],
+            "related_concepts": [
+              "doubling spaces",
+              "abelian varieties",
+              "generalized complex geometry",
+              "homological mirror symmetry"
+            ],
+            "one_line_context": "The speaker explores the geometry of doubling spaces on abelian varieties and their applications to generalized complex geometry.",
             "ai_generated": true
           },
-          "abstract": null,
+          "abstract": "We will explore the geometry of \"doubling spaces\" on abelian varieties, a construction originating in supersymmetric string theories formulated on the torus. In these supersymmetric string theories, where symplectic structures and complex structures are both relevant, the doubling space is a natural common ground for both structures as well as a natural setting for generalized complex geometry. With the homological mirror symmetry conjecture in mind, we will then explore a modification of Lagrangian Floer cohomology on the doubling space which naturally computes both Fukaya category hom-spaces and derived category ext-groups of line bundles in the same way, with potential applications to computing cohomology of generalized complex branes.",
           "affiliation": "Lafayette College",
           "datetime_end": "2023-12-01T17:00:00",
           "datetime_start": "2023-12-01T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Daniel Halmrast"
         },
         {
-          "title": "Talk TBD",
+          "title": "Abstract TBD",
           "annotations": {
             "prerequisites": [],
             "related_concepts": [],
-            "one_line_context": "This is a placeholder for an upcoming seminar talk.",
+            "one_line_context": "Talk with abstract yet to be determined.",
             "ai_generated": true
           },
           "abstract": null,
           "affiliation": "VT",
           "datetime_end": "2023-12-08T17:00:00",
           "datetime_start": "2023-12-08T16:00:00",
-          "location": null,
+          "location": "McBryde Hall 563",
           "series": "Geometry/Topology Seminar",
           "speaker": "Edgar Saenz"
         }
@@ -14305,74 +14324,27 @@
       ]
     },
     "https://ece.vt.edu/news/vt-ece-department-news/fall-2026-colloquium.html": {
-      "hash": "2ff738b3bedffad97b01507141f6275468f0bce224fdd7cea3fbbbc7886cc030",
+      "hash": "4dbdea39ac0a32eb95e2284d8b22c572d45ab16fd2874ccbff884b9129d1433e",
       "talks": [
-        {
-          "title": "From Managing Teams to Managing Agents",
-          "annotations": {
-            "prerequisites": [
-              "Software engineering",
-              "Basic programming concepts"
-            ],
-            "related_concepts": [
-              "Artificial intelligence",
-              "AI agents",
-              "Engineering management",
-              "Software development lifecycle"
-            ],
-            "one_line_context": "A director of engineering discusses how AI agents are transforming software development teams and engineering workflows.",
-            "ai_generated": true
-          },
-          "abstract": "Over the past 20 years, my job has evolved from writing code, to building and leading engineering teams, and now, somewhat unexpectedly, back toward building software, this time alongside AI agents. In this talk, I'll share what it looks like to work on a small, AI-forward engineering team where agents are becoming part of the everyday development process. We'll look at what AI is genuinely good at today, where it still falls short, and how the role of a software engineer changes when writing code is no longer the only, or even the primary, way you contribute to a codebase. Drawing on my experience as an engineer, engineering executive, and now a leader of a small team building heavily with AI, I'll explore the surprising similarities between managing people and managing agents: providing context, breaking down problems, delegating work, reviewing results, and knowing when to step in. Most importantly, we'll talk about what these changes might mean for students entering the workforce now, and which skills become more valuable, not less, as AI becomes a bigger part of how we build software.",
-          "affiliation": "Fivetran/dbt Labs",
-          "datetime_end": "2026-11-11T17:00:00",
-          "datetime_start": "2026-11-11T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
-          "series": "ECE/CS Colloquium",
-          "speaker": "Brian Hartsock"
-        },
-        {
-          "title": "My Career in Technology Go-to-Market",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Technology sales",
-              "Go-to-market strategy",
-              "Cloud computing",
-              "SaaS",
-              "Business leadership"
-            ],
-            "one_line_context": "The President and CRO of Docusign shares her career journey and insights into technology go-to-market strategies.",
-            "ai_generated": true
-          },
-          "abstract": "Upon graduating from Virginia Tech, Paula Hansen decided to pursue technology sales as a career. From semiconductors, to networking hardware, to cloud to SaaS, Hansen enjoys the intersection of technology and business outcomes. Today she is President and Chief Revenue Officer at Docusign leading an organization of 3000 and managing revenue of $3.3B. Hear about this career path and all that is involved in go-to-market from a fellow Hokie.",
-          "affiliation": "Docusign",
-          "datetime_end": "2026-11-18T17:00:00",
-          "datetime_start": "2026-11-18T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
-          "series": "ECE/CS Colloquium",
-          "speaker": "Paula Hansen"
-        },
         {
           "title": "Startups: The Good, The Bad, and The Ugly",
           "annotations": {
             "prerequisites": [
-              "Engineering principles"
+              "basic software engineering principles"
             ],
             "related_concepts": [
-              "Entrepreneurship",
-              "Startup founding",
-              "Venture capital",
-              "Product marketing"
+              "venture capital",
+              "startup management",
+              "product marketing"
             ],
-            "one_line_context": "An experienced operator and investor provides a practical framework for the engineering founder journey.",
+            "one_line_context": "This talk provides a practical framework for the founder journey, discussing common startup mistakes and what venture capitalists look for.",
             "ai_generated": true
           },
           "abstract": "Most engineers who want to build a company will make the same mistakes – not because they lack technical skills, but because no one gave them an honest picture of what founding a company actually involves. This session draws on thirty years of experience as an operator, executive, and venture capital partner – across multiple industries, company builds, exits, and investment decisions – to give engineering students a practical framework for the founder journey. Topics include the mistakes founders most commonly make, what venture capitalists are actually looking for and how founders tend to misread that relationship, and what a realistic path from engineer to founder looks like. The lessons are drawn from specific experiences – some successful, some not.",
-          "affiliation": "Reach Power",
+          "affiliation": "President and Head of GTM, Reach Power",
           "datetime_end": "2026-12-02T17:00:00",
           "datetime_start": "2026-12-02T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "Jeff White"
         },
@@ -14380,67 +14352,67 @@
           "title": "From Virginia Tech to Silicon Valley: Navigating the AI Revolution — Career Insights, Tech Trends and Opportunities.",
           "annotations": {
             "prerequisites": [
-              "Basic computer science and engineering concepts"
+              "general technology literacy"
             ],
             "related_concepts": [
-              "Artificial intelligence",
-              "Generative AI",
-              "Cloud infrastructure",
-              "Semiconductors",
-              "Career development"
+              "artificial intelligence",
+              "cloud infrastructure",
+              "semiconductors",
+              "generative AI"
             ],
-            "one_line_context": "A Meta director of product management discusses AI industry trends and career navigation for emerging professionals.",
+            "one_line_context": "This talk explores key industry trends shaping artificial intelligence and offers career insights for navigating the tech landscape.",
             "ai_generated": true
           },
           "abstract": "The technology industry is undergoing a seismic transformation driven by artificial intelligence. In this talk, Wattoo—a Virginia Tech alumnus and Director of Product Management at Meta—shares his 20+ year career journey from the halls of Virginia Tech to leadership roles at Qualcomm, Amazon, and Meta, spanning semiconductors, smartphones, cloud infrastructure, and AI. Wattoo will explore the key industry trends shaping AI today—from foundation models and generative AI to the infrastructure powering them at scale—and what these shifts mean for the broader tech landscape. He will then turn his focus to what matters most for students and emerging professionals: how to position yourself for success in this rapidly evolving field, what skills and mindsets are most valuable, and how to identify and seize the opportunities that AI is creating across every sector. Whether you're studying engineering, computer science, business, or any discipline intersecting with technology, this talk will equip you with a practitioner's perspective on where the industry is headed and how you can be part of shaping it.",
-          "affiliation": "Meta",
+          "affiliation": "Director of Product Management, Meta",
           "datetime_end": "2026-09-02T17:00:00",
           "datetime_start": "2026-09-02T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "Faisal Wattoo"
         },
         {
-          "title": "Enterprise systems and AI-driven architecture",
+          "title": "What does it take to build enterprise systems that can keep up with today’s demands and tomorrow’s AI-driven future?",
           "annotations": {
             "prerequisites": [
-              "Computer systems",
-              "Software architecture fundamentals"
+              "system architecture",
+              "computer engineering fundamentals"
             ],
             "related_concepts": [
-              "Low-latency systems",
-              "High-throughput computing",
-              "System architecture",
-              "Artificial intelligence"
+              "low-latency systems",
+              "high-throughput computing",
+              "enterprise technology platforms"
             ],
-            "one_line_context": "An enterprise platform head explores low-latency system design and the impact of AI on architecture.",
+            "one_line_context": "This talk examines the architectural challenges of designing scalable, high-performance platforms for modern enterprise systems.",
             "ai_generated": true
           },
           "abstract": "What does it take to build enterprise systems that can keep up with today’s demands and tomorrow’s AI-driven future? This talk explores the challenges of designing low-latency, high-throughput products and how the rise of AI is driving changes in system architecture. Students will learn about key considerations for building scalable, high-performance platforms designed to evolve with emerging technologies.",
-          "affiliation": "Bloomberg",
+          "affiliation": "Head of Product – Enterprise Platform & Technology, Bloomberg",
           "datetime_end": "2026-09-09T17:00:00",
           "datetime_start": "2026-09-09T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "Pratik Karia"
         },
         {
           "title": "You Don't Have to Be the Smartest Engineer in the Room",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Engineering career growth",
-              "Business acumen",
-              "Cross-functional collaboration"
+            "prerequisites": [
+              "engineering basics"
             ],
-            "one_line_context": "A tech CTO discusses how curiosity about business drivers and non-technical levers can accelerate an engineering career.",
+            "related_concepts": [
+              "business drivers",
+              "team leadership",
+              "company growth"
+            ],
+            "one_line_context": "This talk discusses the business and human levers that drive teams and companies beyond pure technical work.",
             "ai_generated": true
           },
           "abstract": "I got my first job at a haptics startup a decade before haptics was a thing. Everybody seemed smarter than me, so I had to find another way to be valuable. I got curious about everything that wasn't my job. What customers were trying to do. How the company made money. Why the plan kept changing. Twenty-six years and four companies later, I've run engineering on three continents for a public company and co-founded one I helped grow from 5 to 500. This talk is about the levers — what drives your team, your boss, your business — and how they shift under venture, private-equity, or public ownership. Understanding them made me more valuable than my technical work ever could. I'll help you see them, too.",
-          "affiliation": "GLOBO",
+          "affiliation": "CTO, GLOBO",
           "datetime_end": "2026-09-16T17:00:00",
           "datetime_start": "2026-09-16T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "Ryan Toohil"
         },
@@ -14448,23 +14420,22 @@
           "title": "An Unscheduled Landing in Aerospace",
           "annotations": {
             "prerequisites": [
-              "Embedded systems",
-              "Low-level programming (C and assembly)"
+              "low-level programming",
+              "C or assembly language"
             ],
             "related_concepts": [
-              "Safety-critical systems",
-              "Flight controls",
-              "Embedded software",
-              "Aerospace engineering"
+              "embedded systems",
+              "safety-critical systems",
+              "product lifecycle management"
             ],
-            "one_line_context": "An aerospace engineering manager shares insights on developing safety-critical embedded systems and career navigation.",
+            "one_line_context": "This talk shares a career journey through developing safety-critical flight and engine control systems in aerospace engineering.",
             "ai_generated": true
           },
           "abstract": "When graduating with an engineering degree, few careers follow a straight line. Fewer still are planned down to the exact subfield destination. In this talk, John Daniel shares his journey from writing and testing low-level C and assembly code running on DSPs for tactical radios to directing multidisciplinary teams developing safety-critical flight and engine control systems. Drawing from experience across the entire product lifecycle, Daniel will discuss the engineering rigor behind systems that can never be safe enough, the power of embracing high-stakes opportunities, and how curiosity outside your job description can define your career.",
-          "affiliation": "Collins Aerospace",
+          "affiliation": "Senior Engineering Manager, Collins Aerospace",
           "datetime_end": "2026-09-23T17:00:00",
           "datetime_start": "2026-09-23T16:00:00",
-          "location": "Virginia Tech Academic Building One, Room 2110, 3625 Potomac Ave, Alexandria, VA 22305",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "John Daniel"
         },
@@ -14472,82 +14443,88 @@
           "title": "My Journey to Make AI More Approachable",
           "annotations": {
             "prerequisites": [
-              "Artificial Intelligence",
-              "Machine Learning Systems",
-              "Distributed Computing"
+              "computer architecture",
+              "artificial intelligence fundamentals"
             ],
             "related_concepts": [
-              "GPU acceleration",
-              "Model training and inference",
-              "Resource-aware system design"
+              "high-performance computing",
+              "distributed systems",
+              "resource-aware system design"
             ],
-            "one_line_context": "This talk explores how to redesign AI systems using resource-aware methods like ZeRO-Offload and BloomBee to lower the computational barriers of large-scale AI.",
+            "one_line_context": "This talk details research into redesigning AI systems to enable efficient model training and inference using more accessible hardware.",
             "ai_generated": true
           },
           "abstract": "Today’s most capable AI models often require massive GPU clusters and infrastructure available to only a small number of organizations. Li's research asks a different question: Can we redesign AI systems so that more people can use the computing resources already available to them? In this talk, Li will share two steps in his journey to make AI more approachable. ZeRO-Offload combines CPU and GPU resources to enable efficient training of models with more than 13 billion parameters on a single consumer-class GPU. BloomBee extends this vision to inference by coordinating heterogeneous, geographically distributed devices over bandwidth-constrained internet connections. Together, these projects demonstrate how resource-aware system design can lower the barriers to large-scale AI and move AI computation beyond expensive, centralized GPU clusters.",
-          "affiliation": null,
-          "datetime_end": null,
-          "datetime_start": "2026-10-07T00:00:00",
-          "location": null,
+          "affiliation": "Associate Professor Computer Science and Engineering, UC Merced",
+          "datetime_end": "2026-09-30T17:00:00",
+          "datetime_start": "2026-09-30T16:00:00",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
-          "speaker": "Li"
+          "speaker": "Dong Li"
         },
         {
           "title": "Compelling Role of Technology Leadership",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Technology leadership",
-              "Data enablement",
-              "Organizational strategy"
+            "prerequisites": [
+              "information technology basics"
             ],
-            "one_line_context": "This talk discusses how the role of technology leaders evolves in response to emerging industry trends, business models, and regulatory expectations.",
+            "related_concepts": [
+              "technology strategy",
+              "digital leadership",
+              "business enablement"
+            ],
+            "one_line_context": "This talk addresses how technology leadership roles evolve alongside emerging industry trends and business strategy.",
             "ai_generated": true
           },
           "abstract": "With technology & data enablement at the forefront of organizational strategy & mission, our role as technology leaders evolve & pivot with emerging industry trends, business models, technology footprints, regulatory exposure, and executive and market expectations",
-          "affiliation": "KBI Biopharma",
-          "datetime_end": null,
-          "datetime_start": "2026-10-07T00:00:00",
-          "location": null,
+          "affiliation": "CTO, KBI Biopharma",
+          "datetime_end": "2026-10-07T17:00:00",
+          "datetime_start": "2026-10-07T16:00:00",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "Karla Gill"
         },
         {
           "title": "Hype to Value: Finding Durable Signal in AI Noise",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Enterprise AI adoption",
-              "Product management",
-              "Automation services"
+            "prerequisites": [
+              "basic artificial intelligence concepts"
             ],
-            "one_line_context": "This talk examines how companies cut through AI hype to make high-stakes decisions about incorporating AI into products and workflows.",
+            "related_concepts": [
+              "AI strategy",
+              "software product management",
+              "enterprise automation"
+            ],
+            "one_line_context": "This talk examines how companies cut through AI hype to integrate durable value into their products and workflows.",
             "ai_generated": true
           },
           "abstract": "Every company claims to have an AI strategy — but what does that actually mean in practice? Behind the announcements, organizations are making high-stakes decisions with incomplete information, caught between competitive pressures and employees whose work is being rapidly reshaped. Drawing on firsthand experience, this talk will look at how companies are trying to answer the questions they're all wrestling with: How does AI change the way we work? How do we incorporate AI into the products and services we offer? And how will it reshape our customers' relationships with us?",
-          "affiliation": "Salesforce",
-          "datetime_end": null,
-          "datetime_start": "2026-10-14T00:00:00",
-          "location": null,
+          "affiliation": "VP of Product Management, Salesforce",
+          "datetime_end": "2026-10-14T17:00:00",
+          "datetime_start": "2026-10-14T16:00:00",
+          "location": "Virginia Tech Academic Building One, 3625 Potomac Ave, Alexandria , VA 22305, Room 2110",
           "series": "ECE/CS Colloquium",
           "speaker": "Andrew Hall"
         },
         {
           "title": "Grog Finds a Rock: What Cavemen, Cost, and Coordination Teach Us About AI",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "AI experimentation",
-              "Digital engineering transformation",
-              "Model-Based Systems Engineering"
+            "prerequisites": [
+              "Basic AI concepts"
             ],
-            "one_line_context": "This talk shares practical lessons from moving AI experimentation into engineering workflows and internal operations.",
+            "related_concepts": [
+              "Artificial Intelligence",
+              "Engineering Workflows",
+              "Data Protection",
+              "Cost Management"
+            ],
+            "one_line_context": "This talk explores how companies adopt and coordinate AI tools, evaluating their practical fit, cost, and impact on engineering workflows.",
             "ai_generated": true
           },
-          "abstract": "Meet Grog, a fictional fellow who finds a powerful new tool—a rock—and immediately tries to use it for everything. His learning curve mirrors a challenge facing nearly every company adopting AI: capability does not guarantee fit. Tracy Gregorio, CEO of G2 Ops, shares how G2 Ops moved from early AI experimentation to practical applications in engineering workflows and internal operations. Following Grog from one rock to a coordinated crew, she will discuss what G2 Ops learned about coordinating AI, verifying its work, protecting data, and matching the tool—and its cost—to the job. The discussion will also examine how AI is reshaping engineering work, placing greater emphasis on defining objectives, designing workflows, and verifying results. Blending hard-won experience with humor, this talk is about how companies are wrestling with AI—and what it means for the students about to enter that fight.",
-          "affiliation": "G2 Ops, Inc.",
+          "abstract": "Grog Finds a Rock: What Cavemen, Cost, and Coordination Teach Us About AI. Meet Grog, a fictional fellow who finds a powerful new tool—a rock—and immediately tries to use it for everything. His learning curve mirrors a challenge facing nearly every company adopting AI: capability does not guarantee fit. Tracy Gregorio, CEO of G2 Ops, shares how G2 Ops moved from early AI experimentation to practical applications in engineering workflows and internal operations. Following Grog from one rock to a coordinated crew, she will discuss what G2 Ops learned about coordinating AI, verifying its work, protecting data, and matching the tool—and its cost—to the job. The discussion will also examine how AI is reshaping engineering work, placing greater emphasis on defining objectives, designing workflows, and verifying results. Blending hard-won experience with humor, this talk is about how companies are wrestling with AI—and what it means for the students about to enter that fight.",
+          "affiliation": "G2 Ops",
           "datetime_end": null,
-          "datetime_start": "2026-10-21T00:00:00",
+          "datetime_start": null,
           "location": null,
           "series": "ECE/CS Colloquium",
           "speaker": "Tracy Gregorio"
@@ -14556,21 +14533,20 @@
           "title": "Building Real-World AI Evals for Complex Systems",
           "annotations": {
             "prerequisites": [
-              "Large Language Models",
-              "Human-Computer Interaction",
-              "Systems Engineering"
+              "Systems Engineering",
+              "Human-Computer Interaction"
             ],
             "related_concepts": [
-              "Agentic workflows",
-              "Evaluation frameworks",
-              "User experience research"
+              "Large Language Models",
+              "Agentic Workflows",
+              "Evaluation Frameworks"
             ],
-            "one_line_context": "This talk presents dynamic, human-in-the-loop evaluation frameworks to measure the real-world behavior of large language models and agentic workflows.",
+            "one_line_context": "This talk discusses dynamic, human-in-the-loop evaluation frameworks needed to measure large language models and agentic workflows in real-world use.",
             "ai_generated": true
           },
-          "abstract": "Large language models and agentic workflows are advancing faster than our ability to measure them. Traditional engineering benchmarks do not consistently capture how these systems behave in the hands of real users. Drawing on experience across healthcare, consumer tech, and design, this talk makes the case for what the next generation of engineers will need to build instead: dynamic, human-in-the-loop evaluation frameworks that sit at the intersection of core systems engineering and human-computer interaction.",
+          "abstract": "Building Real-World AI Evals for Complex Systems. Large language models and agentic workflows are advancing faster than our ability to measure them. Traditional engineering benchmarks do not consistently capture how these systems behave in the hands of real users. Drawing on experience across healthcare, consumer tech, and design, this talk makes the case for what the next generation of engineers will need to build instead: dynamic, human-in-the-loop evaluation frameworks that sit at the intersection of core systems engineering and human-computer interaction.",
           "affiliation": "Figma",
-          "datetime_end": null,
+          "datetime_end": "2026-10-28T00:00:00",
           "datetime_start": "2026-10-28T00:00:00",
           "location": null,
           "series": "ECE/CS Colloquium",
@@ -14581,252 +14557,82 @@
           "annotations": {
             "prerequisites": [
               "Electrical Engineering",
-              "Radio Frequency (RF)"
+              "RF Communications"
             ],
             "related_concepts": [
-              "Satellite communications",
-              "Laser communications",
-              "Space missions"
+              "Satellite Communications",
+              "Laser Communications",
+              "Astrophysics Missions"
             ],
-            "one_line_context": "This talk traces a career journey from foundational electrical engineering lessons to leading NASA space communication and navigation projects.",
+            "one_line_context": "This talk tracks a four-decade career at NASA, exploring how foundational lessons in RF and laser communications helped reshape space mission data transmission.",
             "ai_generated": true
           },
-          "abstract": "In the early 1980s, an average, self-described shy electrical engineering student sat in a Virginia Tech classroom, discovering satellite communications for the first time. Over the next four decades, those foundational lessons became the launchpad for an extraordinary career at NASA. This talk tracks that journey from Blacksburg to the stars, exploring how a technical foundation in RF and emerging laser communications helped reshape how NASA transmits mission data. Discover how technical expertise evolved into leadership, ultimately guiding NASA’s most prestigious flagship astrophysics missions to unlock the secrets of the cosmos.",
+          "abstract": "C is for Communications and the Cosmos. In the early 1980s, an average, self-described shy electrical engineering student sat in a Virginia Tech classroom, discovering satellite communications for the first time. Over the next four decades, those foundational lessons became the launchpad for an extraordinary career at NASA. This talk tracks that journey from Blacksburg to the stars, exploring how a technical foundation in RF and emerging laser communications helped reshape how NASA transmits mission data. Discover how technical expertise evolved into leadership, ultimately guiding NASA’s most prestigious flagship astrophysics missions to unlock the secrets of the cosmos.",
           "affiliation": "NASA Goddard Space Flight Center",
-          "datetime_end": null,
+          "datetime_end": "2026-11-04T00:00:00",
           "datetime_start": "2026-11-04T00:00:00",
           "location": null,
           "series": "ECE/CS Colloquium",
           "speaker": "Cathy Barclay"
+        },
+        {
+          "title": "From Managing Teams to Managing Agents",
+          "annotations": {
+            "prerequisites": [
+              "Software Engineering"
+            ],
+            "related_concepts": [
+              "AI Agents",
+              "Engineering Leadership",
+              "Software Development Workflows"
+            ],
+            "one_line_context": "This talk explores how software development changes when working alongside AI agents and the similarities between managing people and managing agents.",
+            "ai_generated": true
+          },
+          "abstract": "From Managing Teams to Managing Agents. Over the past 20 years, my job has evolved from writing code, to building and leading engineering teams, and now, somewhat unexpectedly, back toward building software, this time alongside AI agents. In this talk, I’ll share what it looks like to work on a small, AI-forward engineering team where agents are becoming part of the everyday development process. We’ll look at what AI is genuinely good at today, where it still falls short, and how the role of a software engineer changes when writing code is no longer the only, or even the primary, way you contribute to a codebase. Drawing on my experience as an engineer, engineering executive, and now a leader of a small team building heavily with AI, I’ll explore the surprising similarities between managing people and managing agents: providing context, breaking down problems, delegating work, reviewing results, and knowing when to step in. Most importantly, we’ll talk about what these changes might mean for students entering the workforce now, and which skills become more valuable, not less, as AI becomes a bigger part of how we build software.",
+          "affiliation": "Fivetran/dbt Labs",
+          "datetime_end": "2026-11-11T00:00:00",
+          "datetime_start": "2026-11-11T00:00:00",
+          "location": null,
+          "series": "ECE/CS Colloquium",
+          "speaker": "Brian Hartsock"
+        },
+        {
+          "title": "My Career in Technology Go-to-Market",
+          "annotations": {
+            "prerequisites": [
+              "Electrical Engineering"
+            ],
+            "related_concepts": [
+              "Technology Sales",
+              "Business Outcomes",
+              "Go-to-Market Strategy"
+            ],
+            "one_line_context": "This talk explores a career path at the intersection of technology and business outcomes in go-to-market strategies.",
+            "ai_generated": true
+          },
+          "abstract": "My Career in Technology Go-to-Market. Upon graduating from Virginia Tech, Paula Hansen decided to pursue technology sales as a career. From semiconductors, to networking hardware, to cloud to SaaS, Hansen enjoys the intersection of technology and business outcomes. Today she is President and Chief Revenue Officer at Docusign leading an organization of 3000 and managing revenue of $3.3B. Hear about this career path and all that is involved in go-to-market from a fellow Hokie.",
+          "affiliation": "Docusign",
+          "datetime_end": "2026-11-18T00:00:00",
+          "datetime_start": "2026-11-18T00:00:00",
+          "location": null,
+          "series": "ECE/CS Colloquium",
+          "speaker": "Paula Hansen"
         }
       ]
     },
     "https://math.vt.edu/calendar.html": {
-      "hash": "18a1e88ce4cc5bd5f75df46d3cc7710657c24fce8c63c43a184da4b470d8c67f",
+      "hash": "5d18b28ad5a143a4c8cb96af8ca2d7d6cc2c1fe5d90abe8451195da971534f6a",
       "talks": [
         {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [
-              "Numerical Analysis"
-            ],
-            "related_concepts": [
-              "Applied Mathematics",
-              "Numerical Methods"
-            ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series presented by Gregory Janes from Virginia Tech.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": "Virginia Tech",
-          "datetime_end": "2026-11-09T13:15:00",
-          "datetime_start": "2026-11-09T12:15:00",
-          "location": "Data and Decision Sciences 450",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": "Gregory Janes"
-        },
-        {
           "title": "Geometry/Topology seminar",
-          "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
-            "related_concepts": [
-              "Differential Geometry",
-              "Algebraic Topology"
-            ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2026-11-10T17:00:00",
-          "datetime_start": "2026-11-10T16:00:00",
-          "location": "McB 563",
-          "series": "Department Calendar",
-          "speaker": null
-        },
-        {
-          "title": "AMPS - Simone Rademacher",
-          "annotations": {
-            "prerequisites": [
-              "Mathematical Physics",
-              "Analysis"
-            ],
-            "related_concepts": [
-              "Quantum Mechanics",
-              "Functional Analysis"
-            ],
-            "one_line_context": "This is a talk in the Analysis and Math Physics Seminar presented by Simone Rademacher from the University of Mannheim.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": "University of Mannheim",
-          "datetime_end": "2026-11-11T15:00:00",
-          "datetime_start": "2026-11-11T14:00:00",
-          "location": "McB 455 (commons room)",
-          "series": "Department Calendar",
-          "speaker": "Simone Rademacher"
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [
-              "Abstract Algebra"
-            ],
-            "related_concepts": [
-              "Algebraic Geometry",
-              "Combinatorics"
-            ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2026-11-12T10:00:00",
-          "datetime_start": "2026-11-12T09:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Math Education Seminar",
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Mathematics Education",
-              "Pedagogy"
-            ],
-            "one_line_context": "This is a seminar talk in the Math Education Seminar series.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2026-11-12T13:00:00",
-          "datetime_start": "2026-11-12T12:00:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Math Education Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [
-              "Numerical Analysis"
-            ],
-            "related_concepts": [
-              "Computational Mathematics",
-              "Applied Mathematics"
-            ],
-            "one_line_context": "This is an Applied Numerical Analysis Seminar presented by Aryeh keating and Ghafirlia Istafa from Virginia Tech.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": "Virginia Tech",
-          "datetime_end": "2026-11-16T13:15:00",
-          "datetime_start": "2026-11-16T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": "Aryeh keating and Ghafirlia Istafa"
-        },
-        {
-          "title": "Geometry/Topology seminar",
-          "annotations": {
-            "prerequisites": [
               "Geometry",
               "Topology"
             ],
-            "related_concepts": [
-              "Differential Topology",
-              "Manifolds"
-            ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2026-11-17T17:00:00",
-          "datetime_start": "2026-11-17T16:00:00",
-          "location": "McB 563",
-          "series": "Department Calendar",
-          "speaker": null
-        },
-        {
-          "title": "AMPS - Marco Fraccaroli",
-          "annotations": {
-            "prerequisites": [
-              "Mathematical Physics",
-              "Analysis"
-            ],
-            "related_concepts": [
-              "Spectral Theory",
-              "Mathematical Physics"
-            ],
-            "one_line_context": "This is an Analysis and Math Physics Seminar talk presented by Marco Fraccaroli from UMass Lowell.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": "UMass Lowell",
-          "datetime_end": "2026-11-18T17:00:00",
-          "datetime_start": "2026-11-18T16:00:00",
-          "location": "McB 455 (commons room)",
-          "series": "Department Calendar",
-          "speaker": "Marco Fraccaroli"
-        },
-        {
-          "title": "Chain Codes for Binary Images and their Relationship to the Euler Characteristic",
-          "annotations": {
-            "prerequisites": [
-              "Discrete Mathematics",
-              "Topology"
-            ],
-            "related_concepts": [
-              "Digital Image Processing",
-              "Algebraic Topology"
-            ],
-            "one_line_context": "This talk explores chain codes for binary images and their relationship to the Euler characteristic, presented by Elisa Gomez.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": "Universidad Autonoma de Aguascalientes",
-          "datetime_end": "2026-11-19T10:00:00",
-          "datetime_start": "2026-11-19T09:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": "Elisa Gomez"
-        },
-        {
-          "title": "Math Education Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Mathematics Education",
-              "Teaching Methods"
-            ],
-            "one_line_context": "This is a seminar talk in the Math Education Seminar series.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2026-11-19T13:00:00",
-          "datetime_start": "2026-11-19T12:00:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Math Education Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Geometry/Topology seminar",
-          "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
-            "related_concepts": [
-              "Algebraic Topology",
-              "Differential Geometry"
-            ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14834,7 +14640,7 @@
           "datetime_end": "2026-11-24T17:00:00",
           "datetime_start": "2026-11-24T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -14842,10 +14648,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Mathematics Education",
-              "Pedagogy"
+              "Mathematics Education"
             ],
-            "one_line_context": "This is a seminar talk in the Math Education Seminar series.",
+            "one_line_context": "A seminar session dedicated to math education topics.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14859,14 +14664,12 @@
         {
           "title": "Applied Numerical Analysis Seminar",
           "annotations": {
-            "prerequisites": [
-              "Numerical Analysis"
-            ],
+            "prerequisites": [],
             "related_concepts": [
-              "Scientific Computing",
+              "Numerical Analysis",
               "Applied Mathematics"
             ],
-            "one_line_context": "This is an Applied Numerical Analysis Seminar presented by Sam Bender and Kurt Stein from Virginia Tech.",
+            "one_line_context": "A seminar presentation in applied numerical analysis.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14875,20 +14678,17 @@
           "datetime_start": "2026-11-30T12:15:00",
           "location": "Math Commons Room (McBryde 455)",
           "series": "Applied Numerical Analysis Seminar",
-          "speaker": "Sam Bender and Kurt Stein"
+          "speaker": "Sam Bender & Kurt Stein"
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
+            "prerequisites": [],
+            "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "related_concepts": [
-              "Topology",
-              "Geometry"
-            ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14896,21 +14696,18 @@
           "datetime_end": "2026-12-01T17:00:00",
           "datetime_start": "2026-12-01T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "AMPS",
           "annotations": {
-            "prerequisites": [
-              "Mathematical Physics",
-              "Analysis"
-            ],
+            "prerequisites": [],
             "related_concepts": [
-              "Mathematical Physics",
-              "Analysis"
+              "Analysis",
+              "Mathematical Physics"
             ],
-            "one_line_context": "This is a talk in the Analysis and Math Physics Seminar series.",
+            "one_line_context": "Analysis and Math Physics Seminar meeting.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14918,21 +14715,21 @@
           "datetime_end": "2026-12-02T17:00:00",
           "datetime_start": "2026-12-02T16:00:00",
           "location": "McB 455 (commons room)",
-          "series": "Department Calendar",
+          "series": "AMPS",
           "speaker": null
         },
         {
-          "title": "Error-and-Erasure Decoding of Product and Staircase Codes",
+          "title": "Efficient Soft-Output Guessing for Enhanced Quantum Tanner Code Decoding",
           "annotations": {
             "prerequisites": [
-              "Coding Theory",
-              "Linear Algebra"
+              "Quantum Error Correction",
+              "Coding Theory"
             ],
             "related_concepts": [
-              "Error-Correcting Codes",
-              "Information Theory"
+              "Quantum Tanner Codes",
+              "Soft-Output Decoding"
             ],
-            "one_line_context": "This talk covers error-and-erasure decoding of product and staircase codes, presented by Lukas Rapp.",
+            "one_line_context": "A talk discussing efficient soft-output guessing techniques to enhance the decoding of quantum Tanner codes.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14948,10 +14745,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Mathematics Education",
-              "Curriculum Design"
+              "Mathematics Education"
             ],
-            "one_line_context": "This is a seminar talk in the Math Education Seminar series.",
+            "one_line_context": "A seminar session dedicated to math education topics.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14965,14 +14761,12 @@
         {
           "title": "Applied Numerical Analysis Seminar",
           "annotations": {
-            "prerequisites": [
-              "Numerical Analysis"
-            ],
+            "prerequisites": [],
             "related_concepts": [
-              "Model Reduction",
-              "Scientific Computing"
+              "Numerical Analysis",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is an Applied Numerical Analysis Seminar presented by Mike Ackermann and Serkan Gugercin from Virginia Tech.",
+            "one_line_context": "A seminar presentation in applied numerical analysis.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14981,20 +14775,17 @@
           "datetime_start": "2026-12-07T12:15:00",
           "location": "Math Commons Room (McBryde 455)",
           "series": "Applied Numerical Analysis Seminar",
-          "speaker": "Mike Ackermann and Serkan Gugercin"
+          "speaker": "Mike Ackermann & Serkan Gugercin"
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
+            "prerequisites": [],
+            "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "related_concepts": [
-              "Differential Topology",
-              "Geometry"
-            ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15002,21 +14793,18 @@
           "datetime_end": "2026-12-08T17:00:00",
           "datetime_start": "2026-12-08T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "AMPS",
           "annotations": {
-            "prerequisites": [
-              "Mathematical Physics",
-              "Analysis"
-            ],
+            "prerequisites": [],
             "related_concepts": [
-              "Mathematical Physics",
-              "Analysis"
+              "Analysis",
+              "Mathematical Physics"
             ],
-            "one_line_context": "This is a talk in the Analysis and Math Physics Seminar series.",
+            "one_line_context": "Analysis and Math Physics Seminar meeting.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15024,21 +14812,18 @@
           "datetime_end": "2026-12-09T17:00:00",
           "datetime_start": "2026-12-09T16:00:00",
           "location": "McB 455 (commons room)",
-          "series": "Department Calendar",
+          "series": "AMPS",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15046,21 +14831,18 @@
           "datetime_end": "2026-12-15T17:00:00",
           "datetime_start": "2026-12-15T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15068,21 +14850,18 @@
           "datetime_end": "2026-12-22T17:00:00",
           "datetime_start": "2026-12-22T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15090,21 +14869,18 @@
           "datetime_end": "2026-12-29T17:00:00",
           "datetime_start": "2026-12-29T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15112,21 +14888,18 @@
           "datetime_end": "2027-01-05T17:00:00",
           "datetime_start": "2027-01-05T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15134,21 +14907,18 @@
           "datetime_end": "2027-01-12T17:00:00",
           "datetime_start": "2027-01-12T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15156,21 +14926,40 @@
           "datetime_end": "2027-01-19T17:00:00",
           "datetime_start": "2027-01-19T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
+        },
+        {
+          "title": "Optimal Codes for the DNA Coverage Depth Problem / The Service Rate Region of Codes Supporting Designs",
+          "annotations": {
+            "prerequisites": [
+              "Coding Theory"
+            ],
+            "related_concepts": [
+              "DNA Coverage Depth",
+              "Service Rate Region",
+              "Applied Algebra"
+            ],
+            "one_line_context": "A joint presentation on optimal codes for DNA coverage depth and the service rate region of codes supporting designs.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": "Technical University Eindhoven",
+          "datetime_end": "2027-01-21T11:30:00",
+          "datetime_start": "2027-01-21T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": "Matteo Bertuzzo & Andrea Di Gusto"
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15178,21 +14967,36 @@
           "datetime_end": "2027-01-26T17:00:00",
           "datetime_start": "2027-01-26T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-01-28T11:00:00",
+          "datetime_start": "2027-01-28T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15200,21 +15004,36 @@
           "datetime_end": "2027-02-02T17:00:00",
           "datetime_start": "2027-02-02T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-02-04T11:00:00",
+          "datetime_start": "2027-02-04T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15222,21 +15041,36 @@
           "datetime_end": "2027-02-09T17:00:00",
           "datetime_start": "2027-02-09T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-02-11T11:00:00",
+          "datetime_start": "2027-02-11T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15244,21 +15078,36 @@
           "datetime_end": "2027-02-16T17:00:00",
           "datetime_start": "2027-02-16T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-02-18T11:00:00",
+          "datetime_start": "2027-02-18T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15266,21 +15115,36 @@
           "datetime_end": "2027-02-23T17:00:00",
           "datetime_start": "2027-02-23T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-02-25T11:00:00",
+          "datetime_start": "2027-02-25T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15288,21 +15152,36 @@
           "datetime_end": "2027-03-02T17:00:00",
           "datetime_start": "2027-03-02T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-03-04T11:00:00",
+          "datetime_start": "2027-03-04T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15310,21 +15189,18 @@
           "datetime_end": "2027-03-09T17:00:00",
           "datetime_start": "2027-03-09T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
-            "prerequisites": [
-              "Geometry",
-              "Topology"
-            ],
+            "prerequisites": [],
             "related_concepts": [
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15332,7 +15208,151 @@
           "datetime_end": "2027-03-16T17:00:00",
           "datetime_start": "2027-03-16T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-03-18T11:00:00",
+          "datetime_start": "2027-03-18T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-03-25T11:00:00",
+          "datetime_start": "2027-03-25T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-04-01T11:00:00",
+          "datetime_start": "2027-04-01T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-04-08T11:00:00",
+          "datetime_start": "2027-04-08T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-04-15T11:00:00",
+          "datetime_start": "2027-04-15T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-04-22T11:00:00",
+          "datetime_start": "2027-04-22T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-04-29T11:00:00",
+          "datetime_start": "2027-04-29T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
+          "speaker": null
+        },
+        {
+          "title": "Applied Algebra Seminar",
+          "annotations": {
+            "prerequisites": [],
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "ai_generated": true
+          },
+          "abstract": null,
+          "affiliation": null,
+          "datetime_end": "2027-05-06T11:00:00",
+          "datetime_start": "2027-05-06T10:00:00",
+          "location": "118 Steger Hall",
+          "series": "Applied Algebra Seminar",
           "speaker": null
         }
       ]
