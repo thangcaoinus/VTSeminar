@@ -14622,35 +14622,16 @@
       ]
     },
     "https://math.vt.edu/calendar.html": {
-      "hash": "5d18b28ad5a143a4c8cb96af8ca2d7d6cc2c1fe5d90abe8451195da971534f6a",
+      "hash": "19dceba47891f6b97f705764ea3b5f35e67ff91449ecd73004facd4ceec71424",
       "talks": [
-        {
-          "title": "Geometry/Topology seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Geometry",
-              "Topology"
-            ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2026-11-24T17:00:00",
-          "datetime_start": "2026-11-24T16:00:00",
-          "location": "McB 563",
-          "series": "Geometry/Topology seminar",
-          "speaker": null
-        },
         {
           "title": "Math Education Seminar",
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Mathematics Education"
+              "mathematics education"
             ],
-            "one_line_context": "A seminar session dedicated to math education topics.",
+            "one_line_context": "This is a session of the Math Education Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14666,10 +14647,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Numerical Analysis",
-              "Applied Mathematics"
+              "numerical analysis",
+              "applied mathematics"
             ],
-            "one_line_context": "A seminar presentation in applied numerical analysis.",
+            "one_line_context": "This is a session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14685,10 +14666,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14696,7 +14677,7 @@
           "datetime_end": "2026-12-01T17:00:00",
           "datetime_start": "2026-12-01T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14704,32 +14685,32 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Analysis",
-              "Mathematical Physics"
+              "analysis",
+              "mathematical physics"
             ],
-            "one_line_context": "Analysis and Math Physics Seminar meeting.",
+            "one_line_context": "This is a session of the Analysis and Math Physics Seminar.",
             "ai_generated": true
           },
-          "abstract": null,
+          "abstract": "Join the Analysis and Math Physics Seminar on Zoom: https://virginiatech.zoom.us/j/83756806647?pwd=GEN8GbgxKeUaLbUraVV5h6bkhRb2py.1",
           "affiliation": null,
           "datetime_end": "2026-12-02T17:00:00",
           "datetime_start": "2026-12-02T16:00:00",
           "location": "McB 455 (commons room)",
-          "series": "AMPS",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
           "title": "Efficient Soft-Output Guessing for Enhanced Quantum Tanner Code Decoding",
           "annotations": {
             "prerequisites": [
-              "Quantum Error Correction",
-              "Coding Theory"
+              "quantum error correction",
+              "coding theory"
             ],
             "related_concepts": [
-              "Quantum Tanner Codes",
-              "Soft-Output Decoding"
+              "quantum Tanner codes",
+              "decoding algorithms"
             ],
-            "one_line_context": "A talk discussing efficient soft-output guessing techniques to enhance the decoding of quantum Tanner codes.",
+            "one_line_context": "This talk discusses efficient soft-output guessing methods to improve the decoding of quantum Tanner codes.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14745,9 +14726,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Mathematics Education"
+              "mathematics education"
             ],
-            "one_line_context": "A seminar session dedicated to math education topics.",
+            "one_line_context": "This is a session of the Math Education Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14763,10 +14744,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Numerical Analysis",
-              "Applied Mathematics"
+              "numerical analysis",
+              "applied mathematics"
             ],
-            "one_line_context": "A seminar presentation in applied numerical analysis.",
+            "one_line_context": "This is a session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14782,10 +14763,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14793,7 +14774,7 @@
           "datetime_end": "2026-12-08T17:00:00",
           "datetime_start": "2026-12-08T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14801,18 +14782,18 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Analysis",
-              "Mathematical Physics"
+              "analysis",
+              "mathematical physics"
             ],
-            "one_line_context": "Analysis and Math Physics Seminar meeting.",
+            "one_line_context": "This is a session of the Analysis and Math Physics Seminar.",
             "ai_generated": true
           },
-          "abstract": null,
+          "abstract": "Join the Analysis and Math Physics Seminar on Zoom: https://virginiatech.zoom.us/j/83756806647?pwd=GEN8GbgxKeUaLbUraVV5h6bkhRb2py.1",
           "affiliation": null,
           "datetime_end": "2026-12-09T17:00:00",
           "datetime_start": "2026-12-09T16:00:00",
           "location": "McB 455 (commons room)",
-          "series": "AMPS",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14820,10 +14801,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14831,7 +14812,7 @@
           "datetime_end": "2026-12-15T17:00:00",
           "datetime_start": "2026-12-15T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14839,10 +14820,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14850,7 +14831,7 @@
           "datetime_end": "2026-12-22T17:00:00",
           "datetime_start": "2026-12-22T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14858,10 +14839,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14869,7 +14850,7 @@
           "datetime_end": "2026-12-29T17:00:00",
           "datetime_start": "2026-12-29T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14877,10 +14858,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14888,7 +14869,7 @@
           "datetime_end": "2027-01-05T17:00:00",
           "datetime_start": "2027-01-05T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14896,10 +14877,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14907,7 +14888,7 @@
           "datetime_end": "2027-01-12T17:00:00",
           "datetime_start": "2027-01-12T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14915,10 +14896,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14926,21 +14907,21 @@
           "datetime_end": "2027-01-19T17:00:00",
           "datetime_start": "2027-01-19T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
           "title": "Optimal Codes for the DNA Coverage Depth Problem / The Service Rate Region of Codes Supporting Designs",
           "annotations": {
             "prerequisites": [
-              "Coding Theory"
+              "coding theory"
             ],
             "related_concepts": [
-              "DNA Coverage Depth",
-              "Service Rate Region",
-              "Applied Algebra"
+              "DNA coverage depth",
+              "service rate region",
+              "error-correcting codes"
             ],
-            "one_line_context": "A joint presentation on optimal codes for DNA coverage depth and the service rate region of codes supporting designs.",
+            "one_line_context": "This talk covers optimal codes for the DNA coverage depth problem and the service rate region of codes supporting designs.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14956,10 +14937,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14967,7 +14948,7 @@
           "datetime_end": "2027-01-26T17:00:00",
           "datetime_start": "2027-01-26T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14975,9 +14956,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14993,10 +14974,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15004,7 +14985,7 @@
           "datetime_end": "2027-02-02T17:00:00",
           "datetime_start": "2027-02-02T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15012,9 +14993,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15030,10 +15011,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15041,7 +15022,7 @@
           "datetime_end": "2027-02-09T17:00:00",
           "datetime_start": "2027-02-09T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15049,9 +15030,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15067,10 +15048,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15078,7 +15059,7 @@
           "datetime_end": "2027-02-16T17:00:00",
           "datetime_start": "2027-02-16T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15086,9 +15067,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15104,10 +15085,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15115,7 +15096,7 @@
           "datetime_end": "2027-02-23T17:00:00",
           "datetime_start": "2027-02-23T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15123,9 +15104,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15141,10 +15122,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15152,7 +15133,7 @@
           "datetime_end": "2027-03-02T17:00:00",
           "datetime_start": "2027-03-02T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15160,9 +15141,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15178,10 +15159,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15189,7 +15170,7 @@
           "datetime_end": "2027-03-09T17:00:00",
           "datetime_start": "2027-03-09T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15197,10 +15178,10 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Geometry",
-              "Topology"
+              "geometry",
+              "topology"
             ],
-            "one_line_context": "A regular seminar session focused on topics in geometry and topology.",
+            "one_line_context": "This is a session of the Geometry/Topology seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15208,7 +15189,7 @@
           "datetime_end": "2027-03-16T17:00:00",
           "datetime_start": "2027-03-16T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15216,9 +15197,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15234,9 +15215,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15252,9 +15233,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15270,9 +15251,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15288,9 +15269,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15306,9 +15287,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15324,9 +15305,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15342,9 +15323,9 @@
           "annotations": {
             "prerequisites": [],
             "related_concepts": [
-              "Applied Algebra"
+              "applied algebra"
             ],
-            "one_line_context": "A regular seminar session for the Applied Algebra series.",
+            "one_line_context": "This is a session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
