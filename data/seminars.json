@@ -3,432 +3,441 @@
     "title": "From Grazing to Growing Up: Matching Mathematical Tools to Ecological Complexity",
     "annotations": {
       "prerequisites": [
-        "Ordinary differential equations",
-        "Calculus"
+        "differential equations",
+        "calculus"
       ],
       "related_concepts": [
-        "Population dynamics",
-        "Delay differential equations",
-        "Ecological modeling"
+        "mathematical biology",
+        "population dynamics",
+        "delay differential equations"
       ],
-      "one_line_context": "This talk explains how applied mathematicians collaborate with biologists to build differential equation models that capture multi-scale ecological dynamics and population oscillations.",
+      "one_line_context": "This talk explores how applied mathematicians collaborate with biologists to build mechanistic differential equation models that capture complex ecological dynamics.",
       "ai_generated": true
     },
     "abstract": "Classical population models often rely on simple, unstructured differential equations that assume uniform life stages and instantaneous growth. In reality, species have stage-specific traits and behavioral adaptations that require more complicated mathematical tools. In this talk, I will illustrate how applied mathematicians collaborate with biologists to build mechanistic, first-principles models that capture multi-scale ecological dynamics. We begin with grazing, introducing co-limitation functions to capture how nutrient limitations alter feeding behavior. We then transition to growing up, using stage-structured and delay differential equations to model how high nutrient demands in juveniles create developmental bottlenecks. We demonstrate how stage-specific nutrient demands shift stability boundaries and control population oscillations under enrichment. Ultimately, we show how matching the right mathematical framework to biological reality uncovers novel dynamical behaviors and yields deeper insights into complex ecological systems.",
     "affiliation": "VT",
-    "datetime_end": "2026-09-04T17:00:00-04:00",
-    "datetime_start": "2026-09-04T16:00:00-04:00",
+    "datetime_end": "2026-09-04T17:00:00",
+    "datetime_start": "2026-09-04T16:00:00",
     "location": "McBryde 455",
     "series": "Colloquium",
     "speaker": "Angela Peace",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "d203750c1853e4c1"
+    "id": "94fc3626a40dd44a"
   },
   {
     "title": "On-the-Fly Reduced-Order Modeling via Matrix and Tensor Network Low-Rank Approximations",
     "annotations": {
       "prerequisites": [
-        "Linear algebra",
-        "Multivariable calculus",
-        "Differential equations"
+        "linear algebra",
+        "differential equations",
+        "numerical analysis"
       ],
       "related_concepts": [
-        "Tensor networks",
-        "Reduced-order modeling",
-        "Numerical analysis"
+        "tensor networks",
+        "reduced-order modeling",
+        "high-dimensional partial differential equations"
       ],
-      "one_line_context": "This talk discusses computational strategies and low-rank approximation methods for solving high-dimensional matrix and tensor differential equations directly in adaptive forms.",
+      "one_line_context": "This talk introduces computational strategies and adaptive low-rank formulations for solving high-dimensional matrix and tensor differential equations.",
       "ai_generated": true
     },
-    "abstract": "Some of the most computationally demanding problems in science and engineering involve large-scale and high-dimensional matrix and tensor differential equations (MDEs and TDEs). These arise in applications ranging from the Schrodinger equation and kinetic transport models (Fokker-Planck and Boltzmann equations) to probability density function transport in turbulent combustion and Hamilton-Jacobi-Bellman equations. Even in three-dimensional settings, such as turbulent reacting flows, the sheer scale and multiscale structure of the dynamics render direct numerical treatment prohibitively expensive. The underlying challenge is structural: the number of degrees of freedom grows combinatorially with dimension, resolution, or parametric complexity. Low-rank matrix and their extension to tensor network approximations provide a principled framework to address this challenge by exploiting intrinsic low-dimensional structure and multi-dimensional correlations in the solution. In this presentation, we focus on computational strategies for solving nonlinear MDEs and TDEs directly in adaptive low-rank form. We introduce a novel formulation based on adaptive cross interpolation and develop CUR-type decompositions grounded in the Discrete Empirical Interpolation Method (DEIM) for matrix, tensor-train, and Tucker representations. These DEIM-CUR algorithms enable on-the-fly reduced-order modeling with near-optimal accuracy for broad classes of nonlinear dynamical systems. We demonstrate the effectiveness of these approaches across applications in turbulent combustion, sensitivity analysis, uncertainty quantification, and both high-dimensional and large-scale partial differential equations.",
+    "abstract": "Some of the most computationally demanding problems in science and engineering involve large-scale and high-dimensional matrix and tensor differential equations (MDEs and TDEs). These arise in applications ranging from the Schr¨odinger equation and kinetic transport models (Fokker–Planck and Boltzmann equations) to probability density function transport in turbulent combustion and Hamilton–Jacobi–Bellman equations. Even in three-dimensional settings, such as turbulent reacting flows, the sheer scale and multiscale structure of the dynamics render direct numerical treatment prohibitively expensive. The underlying chal- lenge is structural: the number of degrees of freedom grows combinatorially with dimension, resolution, or parametric complexity. Low-rank matrix and their extension to tensor network approximations provide a principled framework to address this challenge by exploiting in- trinsic low-dimensional structure and multi-dimensional correlations in the solution. In this presentation, we focus on computational strategies for solving nonlinear MDEs and TDEs directly in adaptive low-rank form. We introduce a novel formulation based on adaptive cross interpolation and develop CUR-type decompositions grounded in the Discrete Em- pirical Interpolation Method (DEIM) for matrix, tensor-train, and Tucker representations. These DEIM-CUR algorithms enable on-the-fly reduced-order modeling with near-optimal accuracy for broad classes of nonlinear dynamical systems. We demonstrate the effectiveness of these approaches across applications in turbulent com- bustion, sensitivity analysis, uncertainty quantification, and both high-dimensional and large-scale partial differential equations.",
     "affiliation": "University of Pittsburgh",
-    "datetime_end": "2026-09-18T17:00:00-04:00",
-    "datetime_start": "2026-09-18T16:00:00-04:00",
+    "datetime_end": "2026-09-18T17:00:00",
+    "datetime_start": "2026-09-18T16:00:00",
     "location": "McBryde 455",
     "series": "Colloquium",
     "speaker": "Hessam Babaee",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "d286720ec842b676"
+    "id": "262febf3c9ae0ea8"
   },
   {
     "title": "From Host–Pathogen to Vector–Host Systems: Modeling Disease Dynamics",
     "annotations": {
       "prerequisites": [
-        "Differential equations"
+        "ordinary differential equations"
       ],
       "related_concepts": [
-        "Epidemiological modeling",
-        "Disease dynamics"
+        "epidemiology",
+        "mathematical biology",
+        "disease transmission models"
       ],
-      "one_line_context": "This talk presents mathematical models for understanding disease dynamics in host-pathogen and vector-host systems.",
+      "one_line_context": "This talk discusses mathematical modeling techniques used to study the dynamics of infectious disease transmission from host-pathogen to vector-host systems.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT Math Postdocs",
-    "datetime_end": "2026-09-25T17:00:00-04:00",
-    "datetime_start": "2026-09-25T16:00:00-04:00",
+    "datetime_end": "2026-09-25T17:00:00",
+    "datetime_start": "2026-09-25T16:00:00",
     "location": "DDS 130",
     "series": "Colloquium",
     "speaker": "Mohammad Chowdhury",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "0388a664a2efde68"
+    "id": "e0cebed2db8182a7"
   },
   {
     "title": "Investigating Stress During an Emergency Evacuation",
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied mathematics",
-        "Crowd dynamics"
+        "applied mathematics",
+        "crowd dynamics",
+        "modeling"
       ],
-      "one_line_context": "This talk investigates mathematical modeling of stress during emergency evacuations.",
+      "one_line_context": "This talk investigates how stress impacts human behavior and flow during an emergency evacuation.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT Math Postdocs",
-    "datetime_end": "2026-09-25T17:00:00-04:00",
-    "datetime_start": "2026-09-25T16:00:00-04:00",
+    "datetime_end": "2026-09-25T17:00:00",
+    "datetime_start": "2026-09-25T16:00:00",
     "location": "DDS 130",
     "series": "Colloquium",
     "speaker": "Oscar Dufour",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "e5b1104bdbc7d38b"
+    "id": "747017bd168ddd3b"
   },
   {
     "title": "Quantifying the Strength of Cross-Protection Between Dengue and Zika: A Mechanistic Analysis of Subnational Transmission in Brazil",
     "annotations": {
       "prerequisites": [
-        "Differential equations"
+        "differential equations",
+        "probability"
       ],
       "related_concepts": [
-        "Epidemiology",
-        "Mechanistic modeling"
+        "epidemiology",
+        "disease transmission",
+        "mechanistic modeling"
       ],
-      "one_line_context": "This talk uses mechanistic modeling to quantify cross-protection between Dengue and Zika in Brazil.",
+      "one_line_context": "This talk presents a mechanistic analysis to quantify cross-protection between dengue and Zika viruses during transmission in Brazil.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT Math Postdocs",
-    "datetime_end": "2026-09-25T17:00:00-04:00",
-    "datetime_start": "2026-09-25T16:00:00-04:00",
+    "datetime_end": "2026-09-25T17:00:00",
+    "datetime_start": "2026-09-25T16:00:00",
     "location": "DDS 130",
     "series": "Colloquium",
     "speaker": "Daniela Flores Pineda",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "4068fb5cbaa6a259"
+    "id": "7a8b54f6614159de"
   },
   {
     "title": "A lifting--projection method for the homogeneous Landau equation based on TT cross approximation",
     "annotations": {
       "prerequisites": [
-        "Numerical analysis",
-        "Partial differential equations"
+        "numerical analysis",
+        "partial differential equations"
       ],
       "related_concepts": [
+        "kinetic theory",
         "Landau equation",
-        "Tensor-train approximation"
+        "tensor train approximation"
       ],
-      "one_line_context": "This talk introduces a lifting-projection method based on tensor-train cross approximation for solving the homogeneous Landau equation.",
+      "one_line_context": "This talk introduces a lifting-projection numerical method using tensor-train cross approximation for solving the homogeneous Landau equation.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT Math Postdocs",
-    "datetime_end": "2026-09-25T17:00:00-04:00",
-    "datetime_start": "2026-09-25T16:00:00-04:00",
+    "datetime_end": "2026-09-25T17:00:00",
+    "datetime_start": "2026-09-25T16:00:00",
     "location": "DDS 130",
     "series": "Colloquium",
     "speaker": "Kun Huang",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "90e486fbfbfa26ef"
+    "id": "f5ca67aca33d72c6"
   },
   {
     "title": "How Harmonic Analysis Sees the Geometry of Fractals",
     "annotations": {
       "prerequisites": [
-        "Real analysis",
-        "Measure theory"
+        "real analysis",
+        "measure theory"
       ],
       "related_concepts": [
-        "Harmonic analysis",
-        "Fractal geometry"
+        "harmonic analysis",
+        "fractal geometry",
+        "geometric measure theory"
       ],
-      "one_line_context": "This talk explores the connections between harmonic analysis and the geometric properties of fractals.",
+      "one_line_context": "This talk explores how techniques from harmonic analysis can be applied to understand the geometric properties of fractals.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT Math Postdocs",
-    "datetime_end": "2026-09-25T17:00:00-04:00",
-    "datetime_start": "2026-09-25T16:00:00-04:00",
+    "datetime_end": "2026-09-25T17:00:00",
+    "datetime_start": "2026-09-25T16:00:00",
     "location": "DDS 130",
     "series": "Colloquium",
     "speaker": "Quy Pham",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "06b571fbda4a0b0e"
+    "id": "bed7bab18009fc80"
   },
   {
     "title": "Temperature-driven competition and infectious disease dynamics",
     "annotations": {
       "prerequisites": [
-        "Differential equations"
+        "differential equations"
       ],
       "related_concepts": [
-        "Disease dynamics",
-        "Temperature effects on ecology"
+        "mathematical biology",
+        "epidemiology",
+        "thermal ecology"
       ],
-      "one_line_context": "This talk explores how temperature-driven competition impacts infectious disease dynamics.",
+      "one_line_context": "This talk examines how temperature fluctuations drive species competition and impact infectious disease dynamics.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT Math Postdocs",
-    "datetime_end": "2026-09-25T17:00:00-04:00",
-    "datetime_start": "2026-09-25T16:00:00-04:00",
+    "datetime_end": "2026-09-25T17:00:00",
+    "datetime_start": "2026-09-25T16:00:00",
     "location": "DDS 130",
     "series": "Colloquium",
     "speaker": "Nusrat Tabassum",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "9e49692aa6e29db0"
+    "id": "41c4edb35450c4e6"
   },
   {
     "title": "Cut, Paste, Blow Up: a Grothendieck Ring for Varieties with Boundary",
     "annotations": {
       "prerequisites": [
-        "Abstract algebra",
-        "Algebraic geometry"
+        "abstract algebra",
+        "algebraic geometry"
       ],
       "related_concepts": [
-        "Grothendieck ring of varieties",
-        "Motivic invariants",
-        "Hodge theory"
+        "Grothendieck ring",
+        "motivic integration",
+        "logarithmic geometry"
       ],
-      "one_line_context": "This talk introduces a logarithmic Grothendieck ring of varieties with boundary and explores its motivic invariants.",
+      "one_line_context": "This talk introduces a logarithmic Grothendieck ring for varieties with boundary and explores its motivic invariants.",
       "ai_generated": true
     },
-    "abstract": "How many solutions does xy = 1 have over a field with q elements? The answer, q - 1, depends on q; the recipe behind it does not. The Grothendieck ring of varieties records exactly these recipes: cut a variety into pieces, multiply independent choices, and write down a formal class class [X] that contains point-counts over every finite field as well as Hodge-theoretic and birational information over C. What if varieties come with a boundary? Invariance under choice of boundary forces w(w + L - 1) = 0: the boundary appears as a \"negative torus.\" In joint work with A. Gross, D. Holmes, P. Spelier and J. Vogel, we show this single relation is the whole story: the logarithmic Grothendieck ring of varieties with boundary is K_0(Var)[w]/w(w+L-1). I will develop this from explicit counts on planes, blowups and marked projective lines, with no logarithmic geometry assumed, and end with a surprise: the naive logarithmic Hodge table fails the scissors test, while its alternating specialization survives as a genuine logarithmic motivic invariant.",
+    "abstract": "How many solutions does xy = 1 have over a field with q elements? The answer, q − 1, depends on q; the recipe behind it does not. The Grothendieck ring of varieties records exactly these recipes: cut a variety into pieces, multiply independent choices, and write down a formal class class [X] that contains point-counts over every finite field as well as Hodge-theoretic and birational information over C. What if varieties come with a boundary? Invariance under choice of boundary forces w(w + 𝕃 − 1) = 0: the boundary appears as a \"negative torus.\" In joint work with A. Gross, D. Holmes, P. Spelier and J. Vogel, we show this single relation is the whole story: the logarithmic Grothendieck ring of varieties with boundary is \\(K_0(Var)[w]/w(w+\\mathbb{L}-1)\\). I will develop this from explicit counts on planes, blowups and marked projective lines, with no logarithmic geometry assumed, and end with a surprise: the naive logarithmic Hodge table fails the scissors test, while its alternating specialization survives as a genuine logarithmic motivic invariant.",
     "affiliation": "VT",
-    "datetime_end": "2026-10-30T17:00:00-04:00",
-    "datetime_start": "2026-10-30T16:00:00-04:00",
+    "datetime_end": "2026-10-30T17:00:00",
+    "datetime_start": "2026-10-30T16:00:00",
     "location": "McBryde 455",
     "series": "Colloquium",
     "speaker": "Leo Herr",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "776caf57bd980da8"
+    "id": "b4b04670b9ca97fd"
   },
   {
-    "title": "TBD",
+    "title": "The Good, the Bad, and the Ugly: the Promise and Threat of AI in Mathematics",
     "annotations": {
       "prerequisites": [],
-      "related_concepts": [],
-      "one_line_context": "This is a placeholder seminar talk entry with details to be determined.",
+      "related_concepts": [
+        "artificial intelligence",
+        "large language models",
+        "mathematical research and education"
+      ],
+      "one_line_context": "This talk explores the rapid progression of AI and large language models in mathematical research and education, highlighting both their capabilities and limitations.",
       "ai_generated": true
     },
-    "abstract": null,
+    "abstract": "In just the past few years, large language models have gone from struggling with high school algebra to producing a proof of a Millennium Prize problem. This talk will trace that rapid progression and share a personal turning point: a conjecture I had thought about on and off for more than fifteen years, which was proved by an AI model in about two hours. I will describe the result, and what my experience with LLMs, and my discussions with other colleagues, has taught me about how these tools work and where they fall short. From there, I will take an honest look at the good, the bad, and the ugly of AI in mathematical research: real contributions, flawed and overhyped claims, and the troubling situations that have already arisen around credit, verification, and publication. I will highlight several projects I am involved in that illustrate how LLMs can be helpful to mathematicians at all career stages, when used thoughtfully. I will then turn to education, where AI is already reshaping how students learn, and discuss an NSF-funded project exploring how educators can coexist with LLMs. I will close with some predictions and practical suggestions for how our community might embrace the promise of these tools while guarding against the worst threats.",
     "affiliation": "University of Connecticut",
-    "datetime_end": "2026-12-04T17:00:00-04:00",
-    "datetime_start": "2026-12-04T16:00:00-04:00",
+    "datetime_end": "2026-12-04T17:00:00",
+    "datetime_start": "2026-12-04T16:00:00",
     "location": "McBryde 455",
     "series": "Colloquium",
-    "speaker": "Alvaro Lozano-Robledo",
+    "speaker": "Álvaro Lozano-Robledo",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/colloquium/",
-    "id": "26c5c540652c6652"
+    "id": "d60155d39ff74460"
   },
   {
     "title": "Many geometric structures can be described as algebras for a suitable monad",
     "annotations": {
       "prerequisites": [
-        "category theory basics",
-        "abstract algebra"
+        "basic abstract algebra",
+        "category theory basics"
       ],
       "related_concepts": [
         "monads",
-        "ultrafilters",
+        "ultrafilter monad",
         "logarithmic geometry",
-        "Kleisli categories"
+        "Eilenberg-Moore categories"
       ],
-      "one_line_context": "The speaker explains how various geometric structures and logarithmic maps can be described as algebras and morphisms for suitable monads.",
+      "one_line_context": "This talk explains how various geometric structures and logarithmic maps can be described and realized using monads and Kleisli categories.",
       "ai_generated": true
     },
-    "abstract": "Many geometric structures can be described as \\emph{algebras} for a suitable monad. E.g., compact Hausdorff spaces are exactly the algebras for the ultrafilter monad on sets.  I will explain this point of view through several concrete examples, starting with free abelian groups and rings, and then discussing ultrafilters, Eilenberg--Moore categories, and Kleisli categories. The emphasis will be on examples rather than category theory.  The main application is in logarithmic geometry. I will explain how logarithmic maps can be realized as Kleisli morphisms for a natural monad built from Olsson's logarithmic stack. This leads to a functorial tropicalization construction for logarithmic schemes, recovering the usual fans of toric varieties and toroidal embeddings while remaining functorial for arbitrary logarithmic maps. (This talk is meant to be accessible to graduate students)",
+    "abstract": "Many geometric structures can be described as algebras for a suitable monad. E.g., compact Hausdorff spaces are exactly the algebras for the ultrafilter monad on sets. I will explain this point of view through several concrete examples, starting with free abelian groups and rings, and then discussing ultrafilters, Eilenberg--Moore categories, and Kleisli categories. The emphasis will be on examples rather than category theory. The main application is in logarithmic geometry. I will explain how logarithmic maps can be realized as Kleisli morphisms for a natural monad built from Olsson's logarithmic stack. This leads to a functorial tropicalization construction for logarithmic schemes, recovering the usual fans of toric varieties and toroidal embeddings while remaining functorial for arbitrary logarithmic maps.",
     "affiliation": "VT",
-    "datetime_end": "2023-09-22T17:00:00",
-    "datetime_start": "2023-09-22T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-09-22T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Leo Herr",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "af29ac49aa483599"
+    "id": "6c043586407f46d1"
   },
   {
     "title": "Brill--Noether theory of curves on K3 surfaces",
     "annotations": {
       "prerequisites": [
         "algebraic geometry",
-        "algebraic curves"
+        "algebraic curves",
+        "K3 surfaces"
       ],
       "related_concepts": [
         "Brill-Noether theory",
-        "K3 surfaces",
+        "linear systems",
         "vector bundles",
         "Giesker-Petri loci"
       ],
-      "one_line_context": "The speaker surveys recent results on the refined Brill-Noether theory of curves on K3 surfaces and related unstable vector bundles.",
+      "one_line_context": "This talk surveys recent results regarding the refined Brill-Noether theory of curves on K3 surfaces and related unstable vector bundles.",
       "ai_generated": true
     },
-    "abstract": "Brill--Noether theory studies linear systems on an algebraic curve. K3 surfaces have been central in Brill--Noether theory since Lazarfeld's proof of the Brill--Noether theorem, which describes the linear series on a general curve of genus $g$. In this talk, we'll survey some recent results concerning the Brill--Noether theory of curves on K3 surfaces. Specifically, we'll discuss a refined Brill--Noether theory, which aims to understand the linear series on curves with a given Brill--Noether special linear series, and related unstable vector bundles on K3 surfaces with applications to the dimensions of components of Giesker--Petri loci in $\\mathcal{M}_g$, parameterizing curves admitting a linear series with non-injective Petri map.",
+    "abstract": "Brill--Noether theory studies linear systems on an algebraic curve. K3 surfaces have been central in Brill--Noether theory since Lazarfeld's proof of the Brill--Noether theorem, which describes the linear series on a general curve of genus $g$. In this talk, we'll survey some recent results concerning the Brill--Noether theory of curves on K3 surfaces. Specifically, we'll discuss a refined Brill--Noether theory, which aims to understand the linear series on curves with a given Brill--Noether special linear series, and related unstable vector bundles on K3 surfaces with applications to the dimensions of components of Giesker--Petri loci in \\mathcal{M}_g, parameterizing curves admitting a linear series with non-injective Petri map.",
     "affiliation": "OSU (Ohio State)",
-    "datetime_end": "2023-10-06T17:00:00",
-    "datetime_start": "2023-10-06T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-10-06T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Richard Haburcak",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "0bd4b4208713f343"
+    "id": "2b43377dcf3b8ef4"
   },
   {
-    "title": "A moduli-theoretic approach to heights on stacks over function fields",
+    "title": "Moduli-theoretic approach to heights on stacks over function fields",
     "annotations": {
       "prerequisites": [
         "arithmetic geometry",
-        "algebraic stacks"
+        "algebraic stacks",
+        "moduli spaces"
       ],
       "related_concepts": [
-        "moduli stacks",
-        "arithmetic statistics",
         "heights on stacks",
+        "arithmetic statistics",
+        "twisted stable maps",
         "vector bundles on curves"
       ],
-      "one_line_context": "The speaker presents a moduli-theoretic approach to heights on stacks over function fields to study arithmetic counting problems.",
+      "one_line_context": "This talk presents a moduli-theoretic approach to heights on stacks over function fields to translate arithmetic counting problems into geometric questions.",
       "ai_generated": true
     },
-    "abstract": "Many counting problems in arithmetic statistics can be formulated as counting points of bounded height on moduli stacks over global fields. Ellenberg, Satriano, and Zureick-Brown introduced a theory of heights on stacks that provides a common framework for studying these problems. In this talk, I will present a moduli-theoretic approach to heights on stacks over function fields, inspired by Abramovich and Vistoli’s theory of twisted stable maps. The idea is to construct moduli spaces parametrizing points of fixed height, translating arithmetic counting problems into questions about the geometry of these spaces. I will describe this construction for a suitable class of stacks and outline an approach to more general stacks that is closely related to the geometry of the moduli space of vector bundles on a curve. This is based on joint work with Park and Satriano.",
+    "abstract": "Many counting problems in arithmetic statistics can be formulated as counting points of bounded height on moduli stacks over global fields. Ellenberg, Satriano, and Zureick-Brown introduced a theory of heights on stacks that provides a common framework for studying these problems. In this talk, I will present a moduli-theoretic approach to heights on stacks over function fields, inspired by Abramovich and Vistoli’s theory of twisted stable maps. The idea is to construct moduli spaces parametrizing points of fixed height, translating arithmetic counting problems into questions about the geometry of these spaces. I will describe this construction for a suitable class of stacks and outline an approach to more general stacks that is closely related to the geometry of the moduli space of vector bundles on a curve.",
     "affiliation": "UMD",
-    "datetime_end": "2023-10-13T17:00:00",
-    "datetime_start": "2023-10-13T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-10-13T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Dori Bejleri",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "960788c42b1db411"
+    "id": "976b4a9db1111146"
   },
   {
     "title": "Automorphism groups of rational surfaces and log Calabi-Yau surfaces",
     "annotations": {
       "prerequisites": [
         "algebraic geometry",
+        "algebraic surfaces",
         "hyperbolic geometry"
       ],
       "related_concepts": [
         "K3 surfaces",
-        "rational surfaces",
         "automorphism groups",
+        "arithmetic groups",
         "log Calabi-Yau surfaces"
       ],
-      "one_line_context": "The speaker gives examples of rational surfaces whose automorphism groups are not commensurable with an arithmetic group.",
+      "one_line_context": "This talk discusses examples of rational surfaces whose automorphism groups are not commensurable with an arithmetic group.",
       "ai_generated": true
     },
-    "abstract": "In [Algebraic surfaces and hyperbolic geometry, Cambridge University Press, 2012], Totaro gave examples of a K3 surface such that its automorphism group is not commensurable with an arithmetic group, answering a question of Mazur. We give examples of rational surfaces with the same property. Our examples Y are log Calabi-Yau surfaces, i.e., there is a reduced normal crossing divisor D in Y such that K_Y+D=0. This is joint work with Sebastián Torres.",
+    "abstract": "In [Algebraic surfaces and hyperbolic geometry, Cambridge University Press, 2012], Totaro gave examples of a K3 surface such that its automorphism group is not commensurable with an arithmetic group, answering a question of Mazur. We give examples of rational surfaces with the same property. Our examples Y are log Calabi-Yau surfaces, i.e., there is a reduced normal crossing divisor D in Y such that K_Y+D=0.",
     "affiliation": "Princeton",
-    "datetime_end": "2023-10-20T17:00:00",
-    "datetime_start": "2023-10-20T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-10-20T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Jennifer Li",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "d2673bd42e9955d9"
+    "id": "b6aac6a9ad6d7c4f"
   },
   {
     "title": "Geometric Tevelev degrees of projective space",
     "annotations": {
       "prerequisites": [
         "algebraic geometry",
+        "enumerative geometry",
         "Gromov-Witten theory"
       ],
       "related_concepts": [
         "Tevelev degrees",
         "Schubert calculus",
-        "Grassmannians",
-        "RSK correspondence"
+        "torus orbit closures",
+        "matroid theory"
       ],
-      "one_line_context": "The speaker discusses a complete calculation of the geometric Tevelev degrees of projective space using Schubert calculus and matroid theory.",
+      "one_line_context": "This talk explains a complete calculation of the geometric Tevelev degrees of projective space using Schubert calculus and matroid theory.",
       "ai_generated": true
     },
     "abstract": "The geometric Tevelev degrees of projective space enumerate general, pointed curves with fixed complex structure interpolating through the maximal number of points in P^r. The study of the corresponding virtual invariants goes back to the beginning of Gromov-Witten theory in the 1990s, whereas the closely related problem of enumerating linear series on general curves goes back even earlier, to the 19th century. We explain a complete calculation of the geometric Tevelev degrees of projective space in terms of Schubert calculus, which interpolates between both of these worlds. The final answer involves torus orbit closures on Grassmannians, which are fundamental objects in matroid theory. Recent work with Saskia Solotko expresses the invariants alternatively in terms of combinatorics of words, via the RSK correspondence.",
     "affiliation": "Washington University St. Louis",
-    "datetime_end": "2023-10-27T17:00:00",
-    "datetime_start": "2023-10-27T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-10-27T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Carl Lian",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "83a32d4c060c4f05"
+    "id": "ab8c67268fef67b2"
   },
   {
     "title": "K-tropical curves and the tropical Riemann–Roch theorem",
     "annotations": {
       "prerequisites": [
-        "algebraic geometry",
-        "cohomology"
+        "algebraic curves",
+        "algebraic topology",
+        "graph theory"
       ],
       "related_concepts": [
-        "tropical geometry",
         "Riemann-Roch theorem",
+        "tropical geometry",
         "metric graphs",
         "Serre duality"
       ],
-      "one_line_context": "The speaker introduces K-tropical curves to develop a cohomological approach to the tropical Riemann-Roch theorem.",
+      "one_line_context": "This talk introduces K-tropical curves and a cohomological approach to proving the tropical Riemann-Roch theorem.",
       "ai_generated": true
     },
-    "abstract": "The classical Riemann–Roch theorem for algebraic curves relates the geometry of divisors to the cohomology of line bundles. A tropical analogue of this theorem was established by Baker and Norine for finite graphs and subsequently extended to metric graphs. However, unlike its algebraic counterpart, tropical Riemann–Roch has traditionally been proved using combinatorial methods rather than via cohomology. In this talk, I will introduce K-tropical curves, which are metric graphs equipped with a sheaf of rings arising from K-affine structures. These algebraic structures allow us to develop analogues of line bundles and their cohomology in the tropical setting. I will explain how this framework leads to a version of Serre duality and a cohomological approach to the tropical Riemann–Roch theorem. This is joint work with Joe Rabinoff.",
+    "abstract": "The classical Riemann–Roch theorem for algebraic curves relates the geometry of divisors to the cohomology of line bundles. A tropical analogue of this theorem was established by Baker and Norine for finite graphs and subsequently extended to metric graphs. However, unlike its algebraic counterpart, tropical Riemann–Roch has traditionally been proved using combinatorial methods rather than via cohomology. In this talk, I will introduce K-tropical curves, which are metric graphs equipped with a sheaf of rings arising from K-affine structures. These algebraic structures allow us to develop analogues of line bundles and their cohomology in the tropical setting. I will explain how this framework leads to a version of Serre duality and a cohomological approach to the tropical Riemann–Roch theorem.",
     "affiliation": "Duke",
-    "datetime_end": "2023-11-10T17:00:00",
-    "datetime_start": "2023-11-10T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-11-10T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Soham Karwa",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "c260536075aa17bb"
+    "id": "d2b605e4e077d991"
   },
   {
-    "title": "A crash course in mirror symmetry",
+    "title": "A crash course in mirror symmetry and quantum Serre duality",
     "annotations": {
       "prerequisites": [
         "calculus",
-        "differential equations"
+        "ordinary differential equations"
       ],
       "related_concepts": [
         "mirror symmetry",
-        "Calabi-Yau varieties",
         "Gromov-Witten invariants",
+        "Calabi-Yau varieties",
         "quantum Serre duality"
       ],
-      "one_line_context": "The speaker gives a crash course on mirror symmetry and explains how quantum Serre duality computes Gromov-Witten invariants.",
+      "one_line_context": "This talk gives a crash course in mirror symmetry and explains how quantum Serre duality computes Gromov-Witten invariants of Calabi-Yau varieties.",
       "ai_generated": true
     },
-    "abstract": "Mirror symmetry famously relates certain spaces that appear very different, yet encode the same mathematical information through \"mirror images\" on each side. What can be very technical and hard calculations on one, such as counting curves on a Calabi-Yau variety, may become comparatively elementary calculations involving period integrals and differential equations on the other. In this talk, I will give a crash course in some of the ideas, philosophy, and calculations underlying mirror symmetry, with an emphasis on explicit examples. In particular, we will see how quantum Serre duality, in the form developed by Iritani, Mann, and Mignon, allows us to simultaneously compute genus-zero Gromov–Witten invariants of certain Calabi–Yau varieties, including the famous quintic threefold, and their closely related \"local\" counterparts through so-called \"twisted invariants\". Mirror symmetry is the natural context by which to understand these relationships. No prior knowledge of mirror symmetry will be assumed. Much of the computational content will be accessible to advanced undergraduates and graduate students comfortable with solving linear differential equations using power series and the inverse function theorem from calculus 101. Based on recent joint work with Irit Huq-Kuruvilla (arXiv:2611.13126).",
+    "abstract": "Mirror symmetry famously relates certain spaces that appear very different, yet encode the same mathematical information through \"mirror images\" on each side. What can be very technical and hard calculations on one, such as counting curves on a Calabi-Yau variety, may become comparatively elementary calculations involving period integrals and differential equations on the other. In this talk, I will give a crash course in some of the ideas, philosophy, and calculations underlying mirror symmetry, with an emphasis on explicit examples. In particular, we will see how quantum Serre duality, in the form developed by Iritani, Mann, and Mignon, allows us to simultaneously compute genus-zero Gromov–Witten invariants of certain Calabi–Yau varieties, including the famous quintic threefold, and their closely related \"local\" counterparts through so-called \"twisted invariants\". Mirror symmetry is the natural context by which to understand these relationships.",
     "affiliation": "VT",
-    "datetime_end": "2023-11-17T17:00:00",
-    "datetime_start": "2023-11-17T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-11-17T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Michael Schultz",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "df9b9d73cbbc4193"
+    "id": "0acd32549236eee3"
   },
   {
     "title": "Geometry of doubling spaces on abelian varieties",
@@ -439,42 +448,40 @@
       ],
       "related_concepts": [
         "doubling spaces",
-        "abelian varieties",
+        "supersymmetric string theory",
         "generalized complex geometry",
         "homological mirror symmetry"
       ],
-      "one_line_context": "The speaker explores the geometry of doubling spaces on abelian varieties and their applications to generalized complex geometry.",
+      "one_line_context": "This talk explores the geometry of doubling spaces on abelian varieties and a modification of Lagrangian Floer cohomology.",
       "ai_generated": true
     },
     "abstract": "We will explore the geometry of \"doubling spaces\" on abelian varieties, a construction originating in supersymmetric string theories formulated on the torus. In these supersymmetric string theories, where symplectic structures and complex structures are both relevant, the doubling space is a natural common ground for both structures as well as a natural setting for generalized complex geometry. With the homological mirror symmetry conjecture in mind, we will then explore a modification of Lagrangian Floer cohomology on the doubling space which naturally computes both Fukaya category hom-spaces and derived category ext-groups of line bundles in the same way, with potential applications to computing cohomology of generalized complex branes.",
     "affiliation": "Lafayette College",
-    "datetime_end": "2023-12-01T17:00:00",
-    "datetime_start": "2023-12-01T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-12-01T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Daniel Halmrast",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "0dfd3eb17b301d4e"
+    "id": "dcc76437c377d956"
   },
   {
     "title": "Abstract TBD",
     "annotations": {
       "prerequisites": [],
       "related_concepts": [],
-      "one_line_context": "Talk with abstract yet to be determined.",
+      "one_line_context": "This is a seminar talk with an abstract yet to be determined.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": "VT",
-    "datetime_end": "2023-12-08T17:00:00",
-    "datetime_start": "2023-12-08T16:00:00",
-    "location": "McBryde Hall 563",
+    "datetime_start": "2023-12-08T00:00:00",
+    "location": null,
     "series": "Geometry/Topology Seminar",
     "speaker": "Edgar Saenz",
     "department": "Mathematics",
     "source_url": "https://seminar.math.vt.edu/geom-top/",
-    "id": "21327a823f3da3c4"
+    "id": "38c3a195fb102058"
   },
   {
     "title": "Continuous-space occupancy models",
