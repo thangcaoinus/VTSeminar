@@ -253,6 +253,253 @@
     "id": "d60155d39ff74460"
   },
   {
+    "title": "Many geometric structures can be described as algebras for a suitable monad",
+    "annotations": {
+      "prerequisites": [
+        "basic abstract algebra",
+        "category theory basics"
+      ],
+      "related_concepts": [
+        "monads",
+        "ultrafilters",
+        "logarithmic geometry",
+        "Eilenberg-Moore categories"
+      ],
+      "one_line_context": "This talk explains how various geometric structures and logarithmic maps can be framed as algebras and morphisms for monads.",
+      "ai_generated": true
+    },
+    "abstract": "(Joint with Peter Haine) Many geometric structures can be described as \\emph{algebras} for a suitable monad. E.g., compact Hausdorff spaces are exactly the algebras for the ultrafilter monad on sets. I will explain this point of view through several concrete examples, starting with free abelian groups and rings, and then discussing ultrafilters, Eilenberg--Moore categories, and Kleisli categories. The emphasis will be on examples rather than category theory. The main application is in logarithmic geometry. I will explain how logarithmic maps can be realized as Kleisli morphisms for a natural monad built from Olsson's logarithmic stack. This leads to a functorial tropicalization construction for logarithmic schemes, recovering the usual fans of toric varieties and toroidal embeddings while remaining functorial for arbitrary logarithmic maps. (This talk is meant to be accessible to graduate students)",
+    "affiliation": "VT",
+    "datetime_end": null,
+    "datetime_start": "2023-09-22T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Leo Herr",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "6c043586407f46d1"
+  },
+  {
+    "title": "Brill--Noether theory of curves on K3 surfaces",
+    "annotations": {
+      "prerequisites": [
+        "algebraic geometry",
+        "algebraic curves"
+      ],
+      "related_concepts": [
+        "Brill-Noether theory",
+        "K3 surfaces",
+        "vector bundles",
+        "Giesker-Petri loci"
+      ],
+      "one_line_context": "This talk surveys recent results on the Brill-Noether theory of curves on K3 surfaces and related unstable vector bundles.",
+      "ai_generated": true
+    },
+    "abstract": "Brill--Noether theory studies linear systems on an algebraic curve. K3 surfaces have been central in Brill--Noether theory since Lazarfeld's proof of the Brill--Noether theorem, which describes the linear series on a general curve of genus $g$. In this talk, we'll survey some recent results concerning the Brill--Noether theory of curves on K3 surfaces. Specifically, we'll discuss a refined Brill--Noether theory, which aims to understand the linear series on curves with a given Brill--Noether special linear series, and related unstable vector bundles on K3 surfaces with applications to the dimensions of components of Giesker--Petri loci in $\\mathcal{M}_g$, parameterizing curves admitting a linear series with non-injective Petri map.",
+    "affiliation": "OSU (Ohio State)",
+    "datetime_end": null,
+    "datetime_start": "2023-10-06T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Richard Haburcak",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "2b43377dcf3b8ef4"
+  },
+  {
+    "title": "A moduli-theoretic approach to heights on stacks over function fields",
+    "annotations": {
+      "prerequisites": [
+        "algebraic geometry",
+        "moduli stacks"
+      ],
+      "related_concepts": [
+        "arithmetic statistics",
+        "heights on stacks",
+        "twisted stable maps",
+        "vector bundles on curves"
+      ],
+      "one_line_context": "This talk presents a moduli-theoretic approach to heights on stacks over function fields to study arithmetic counting problems.",
+      "ai_generated": true
+    },
+    "abstract": "Many counting problems in arithmetic statistics can be formulated as counting points of bounded height on moduli stacks over global fields. Ellenberg, Satriano, and Zureick-Brown introduced a theory of heights on stacks that provides a common framework for studying these problems. In this talk, I will present a moduli-theoretic approach to heights on stacks over function fields, inspired by Abramovich and Vistoli’s theory of twisted stable maps. The idea is to construct moduli spaces parametrizing points of fixed height, translating arithmetic counting problems into questions about the geometry of these spaces. I will describe this construction for a suitable class of stacks and outline an approach to more general stacks that is closely related to the geometry of the moduli space of vector bundles on a curve. This is based on joint work with Park and Satriano.",
+    "affiliation": "UMD",
+    "datetime_end": null,
+    "datetime_start": "2023-10-13T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Dori Bejleri",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "b41dd8868ea536ac"
+  },
+  {
+    "title": "Automorphism groups of rational surfaces and log Calabi-Yau surfaces",
+    "annotations": {
+      "prerequisites": [
+        "algebraic geometry",
+        "algebraic surfaces",
+        "hyperbolic geometry"
+      ],
+      "related_concepts": [
+        "K3 surfaces",
+        "automorphism groups",
+        "rational surfaces",
+        "log Calabi-Yau surfaces"
+      ],
+      "one_line_context": "This talk provides examples of rational surfaces whose automorphism groups are not commensurable with an arithmetic group.",
+      "ai_generated": true
+    },
+    "abstract": "In [Algebraic surfaces and hyperbolic geometry, Cambridge University Press, 2012], Totaro gave examples of a K3 surface such that its automorphism group is not commensurable with an arithmetic group, answering a question of Mazur. We give examples of rational surfaces with the same property. Our examples Y are log Calabi-Yau surfaces, i.e., there is a reduced normal crossing divisor D in Y such that K_Y+D=0. This is joint work with Sebastián Torres.",
+    "affiliation": "Princeton",
+    "datetime_end": null,
+    "datetime_start": "2023-10-20T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Jennifer Li",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "b6aac6a9ad6d7c4f"
+  },
+  {
+    "title": "Geometric Tevelev degrees of projective space",
+    "annotations": {
+      "prerequisites": [
+        "algebraic geometry",
+        "enumerative geometry"
+      ],
+      "related_concepts": [
+        "Tevelev degrees",
+        "Gromov-Witten theory",
+        "Schubert calculus",
+        "matroid theory"
+      ],
+      "one_line_context": "This talk discusses the calculation of geometric Tevelev degrees of projective space using Schubert calculus and matroid theory.",
+      "ai_generated": true
+    },
+    "abstract": "The geometric Tevelev degrees of projective space enumerate general, pointed curves with fixed complex structure interpolating through the maximal number of points in P^r. The study of the corresponding virtual invariants goes back to the beginning of Gromov-Witten theory in the 1990s, whereas the closely related problem of enumerating linear series on general curves goes back even earlier, to the 19th century. We explain a complete calculation of the geometric Tevelev degrees of projective space in terms of Schubert calculus, which interpolates between both of these worlds. The final answer involves torus orbit closures on Grassmannians, which are fundamental objects in matroid theory. Recent work with Saskia Solotko expresses the invariants alternatively in terms of combinatorics of words, via the RSK correspondence.",
+    "affiliation": "Washington University St. Louis",
+    "datetime_end": null,
+    "datetime_start": "2023-10-27T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Carl Lian",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "ab8c67268fef67b2"
+  },
+  {
+    "title": "K-tropical curves and a cohomological tropical Riemann–Roch theorem",
+    "annotations": {
+      "prerequisites": [
+        "algebraic geometry",
+        "tropical geometry",
+        "cohomology"
+      ],
+      "related_concepts": [
+        "Riemann-Roch theorem",
+        "metric graphs",
+        "line bundles",
+        "Serre duality"
+      ],
+      "one_line_context": "This talk introduces K-tropical curves to develop a cohomological approach to the tropical Riemann-Roch theorem.",
+      "ai_generated": true
+    },
+    "abstract": "The classical Riemann–Roch theorem for algebraic curves relates the geometry of divisors to the cohomology of line bundles. A tropical analogue of this theorem was established by Baker and Norine for finite graphs and subsequently extended to metric graphs. However, unlike its algebraic counterpart, tropical Riemann–Roch has traditionally been proved using combinatorial methods rather than via cohomology. In this talk, I will introduce K-tropical curves, which are metric graphs equipped with a sheaf of rings arising from K-affine structures. These algebraic structures allow us to develop analogues of line bundles and their cohomology in the tropical setting. I will explain how this framework leads to a version of Serre duality and a cohomological approach to the tropical Riemann–Roch theorem. This is joint work with Joe Rabinoff.",
+    "affiliation": "Duke",
+    "datetime_end": null,
+    "datetime_start": "2023-11-10T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Soham Karwa",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "3075859e66451951"
+  },
+  {
+    "title": "A crash course in mirror symmetry and twisted invariants",
+    "annotations": {
+      "prerequisites": [
+        "calculus",
+        "differential equations"
+      ],
+      "related_concepts": [
+        "mirror symmetry",
+        "Gromov-Witten invariants",
+        "Calabi-Yau varieties",
+        "quantum Serre duality"
+      ],
+      "one_line_context": "This talk presents a crash course on mirror symmetry, focusing on explicit examples and quantum Serre duality for computing invariants.",
+      "ai_generated": true
+    },
+    "abstract": "Mirror symmetry famously relates certain spaces that appear very different, yet encode the same mathematical information through \"mirror images\" on each side. What can be very technical and hard calculations on one, such as counting curves on a Calabi-Yau variety, may become comparatively elementary calculations involving period integrals and differential equations on the other. In this talk, I will give a crash course in some of the ideas, philosophy, and calculations underlying mirror symmetry, with an emphasis on explicit examples. In particular, we will see how quantum Serre duality, in the form developed by Iritani, Mann, and Mignon, allows us to simultaneously compute genus-zero Gromov–Witten invariants of certain Calabi–Yau varieties, including the famous quintic threefold, and their closely related \"local\" counterparts through so-called \"twisted invariants\". Mirror symmetry is the natural context by which to understand these relationships. No prior knowledge of mirror symmetry will be assumed. Much of the computational content will be accessible to advanced undergraduates and graduate students comfortable with solving linear differential equations using power series and the inverse function theorem from calculus 101. Based on recent joint work with Irit Huq-Kuruvilla (arXiv:2611.13126).",
+    "affiliation": "VT",
+    "datetime_end": null,
+    "datetime_start": "2023-11-17T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Michael Schultz",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "a562b126cd6315fd"
+  },
+  {
+    "title": "Geometry of doubling spaces on abelian varieties and generalized complex geometry",
+    "annotations": {
+      "prerequisites": [
+        "differential geometry",
+        "complex geometry"
+      ],
+      "related_concepts": [
+        "doubling spaces",
+        "abelian varieties",
+        "string theory",
+        "Lagrangian Floer cohomology",
+        "homological mirror symmetry"
+      ],
+      "one_line_context": "This talk explores the geometry of doubling spaces on abelian varieties and their applications to Lagrangian Floer cohomology.",
+      "ai_generated": true
+    },
+    "abstract": "We will explore the geometry of \"doubling spaces\" on abelian varieties, a construction originating in supersymmetric string theories formulated on the torus. In these supersymmetric string theories, where symplectic structures and complex structures are both relevant, the doubling space is a natural common ground for both structures as well as a natural setting for generalized complex geometry. With the homological mirror symmetry conjecture in mind, we will then explore a modification of Lagrangian Floer cohomology on the doubling space which naturally computes both Fukaya category hom-spaces and derived category ext-groups of line bundles in the same way, with potential applications to computing cohomology of generalized complex branes.",
+    "affiliation": "Lafayette College",
+    "datetime_end": null,
+    "datetime_start": "2023-12-01T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Daniel Halmrast",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "40d77edbdec95b05"
+  },
+  {
+    "title": "Bicritical branched coverings of the sphere and Thurston maps",
+    "annotations": {
+      "prerequisites": [
+        "dynamical systems",
+        "combinatorics",
+        "topology"
+      ],
+      "related_concepts": [
+        "branched coverings",
+        "Thurston maps",
+        "combinatorial dynamics",
+        "Levy cycles"
+      ],
+      "one_line_context": "This talk investigates abstract bicritical dynamic portraits and their realization by branched coverings of the sphere.",
+      "ai_generated": true
+    },
+    "abstract": "Bicritical branched coverings of the sphere provide a natural setting in which to study the interplay between combinatorial dynamics and the theory of Thurston maps. Their dynamics can be encoded by finite directed graphs, called dynamic portraits, which record the forward orbits of critical points and their images. In this talk, we investigate abstract bicritical dynamic portraits and their realization by branched coverings of the sphere. We explore how the combinatorial structure of a portrait influences the existence of Levy cycles. In particular, we discuss conditions under which a bicritical dynamic portrait can be realized by an obstructed Thurston map, and we discuss the classification of the bicritical dynamic portraits that are only realizable by Thurston rational maps. This is joint work with Dheemanth Samji.",
+    "affiliation": "VT",
+    "datetime_end": null,
+    "datetime_start": "2023-12-08T00:00:00",
+    "location": null,
+    "series": "Geometry/Topology Seminar",
+    "speaker": "Edgar Saenz",
+    "department": "Mathematics",
+    "source_url": "https://seminar.math.vt.edu/geom-top/",
+    "id": "423e893d7c7317b4"
+  },
+  {
     "title": "Getting Acquainted at The Maroon Door",
     "annotations": {
       "prerequisites": [],
@@ -7669,69 +7916,6 @@
     "id": "f23f6892a03e6110"
   },
   {
-    "title": "Seminar by Bheom Seok Kim",
-    "annotations": {
-      "prerequisites": [],
-      "related_concepts": [
-        "Agricultural and Applied Economics"
-      ],
-      "one_line_context": "This talk is presented by Bheom Seok Kim from the Department of Agricultural and Applied Economics at Virginia Tech.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": "Department of Agricultural and Applied Economics at Virginia Tech",
-    "datetime_end": null,
-    "datetime_start": "2026-11-13T00:00:00",
-    "location": null,
-    "series": "Seminars",
-    "speaker": "Bheom Seok Kim",
-    "department": "Agricultural and Applied Economics",
-    "source_url": "https://aaec.vt.edu/seminars.html",
-    "id": "4b72a496eb5106bb"
-  },
-  {
-    "title": "Seminar by David Zilberman",
-    "annotations": {
-      "prerequisites": [],
-      "related_concepts": [
-        "Agricultural and Resource Economics"
-      ],
-      "one_line_context": "This talk is presented by Distinguished Professor David Zilberman from UC Berkeley.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": "UC Berkeley",
-    "datetime_end": null,
-    "datetime_start": "2026-11-20T00:00:00",
-    "location": null,
-    "series": "Seminars",
-    "speaker": "David Zilberman",
-    "department": "Agricultural and Applied Economics",
-    "source_url": "https://aaec.vt.edu/seminars.html",
-    "id": "479ed0023dd8def9"
-  },
-  {
-    "title": "Seminar by David Zilberman",
-    "annotations": {
-      "prerequisites": [],
-      "related_concepts": [
-        "Agricultural and Resource Economics"
-      ],
-      "one_line_context": "This talk is presented by David Zilberman from UC Berkeley.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": "Agricultural and Resource Economics Department at UC Berkeley",
-    "datetime_end": null,
-    "datetime_start": "2026-05-04T00:00:00",
-    "location": null,
-    "series": "Seminars",
-    "speaker": "David Zilberman",
-    "department": "Agricultural and Applied Economics",
-    "source_url": "https://aaec.vt.edu/seminars.html",
-    "id": "5faefbe7190b2508"
-  },
-  {
     "title": "Seminar by Deepak Kumar",
     "annotations": {
       "prerequisites": [],
@@ -7759,7 +7943,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Job Market Candidate Deepak Kumar from AAEC, VT.",
+      "one_line_context": "This talk is presented by job market candidate Deepak Kumar from AAEC, VT.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7774,13 +7958,76 @@
     "id": "a56e700dacb44eb0"
   },
   {
+    "title": "Seminar by David Zilberman",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [
+        "Agricultural and Resource Economics"
+      ],
+      "one_line_context": "This talk is presented by David Zilberman, Distinguished Professor of the Graduate School at UC Berkeley.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": "UC Berkeley",
+    "datetime_end": null,
+    "datetime_start": "2026-11-20T00:00:00",
+    "location": null,
+    "series": "Seminars",
+    "speaker": "David Zilberman",
+    "department": "Agricultural and Applied Economics",
+    "source_url": "https://aaec.vt.edu/seminars.html",
+    "id": "479ed0023dd8def9"
+  },
+  {
+    "title": "Seminar by David Zilberman",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [
+        "Agricultural and Resource Economics"
+      ],
+      "one_line_context": "This talk is presented by David Zilberman from UC Berkeley.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": "UC Berkeley",
+    "datetime_end": null,
+    "datetime_start": "2026-05-04T00:00:00",
+    "location": null,
+    "series": "Seminars",
+    "speaker": "David Zilberman",
+    "department": "Agricultural and Applied Economics",
+    "source_url": "https://aaec.vt.edu/seminars.html",
+    "id": "5faefbe7190b2508"
+  },
+  {
+    "title": "Seminar by Bheom Seok Kim",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [
+        "Agricultural and Applied Economics"
+      ],
+      "one_line_context": "This talk is presented by Bheom Seok Kim from the Department of Agricultural and Applied Economics at Virginia Tech.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": "Department of Agricultural and Applied Economics at Virginia Tech",
+    "datetime_end": null,
+    "datetime_start": "2026-11-13T00:00:00",
+    "location": null,
+    "series": "Seminars",
+    "speaker": "Bheom Seok Kim",
+    "department": "Agricultural and Applied Economics",
+    "source_url": "https://aaec.vt.edu/seminars.html",
+    "id": "4b72a496eb5106bb"
+  },
+  {
     "title": "Seminar by Ford Ramsey",
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Ford Ramsey from the University of Georgia.",
+      "one_line_context": "This talk is presented by Ford Ramsey from the University of Georgia.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7801,7 +8048,7 @@
       "related_concepts": [
         "Economics"
       ],
-      "one_line_context": "This talk is presented by Professor Mohammad Abdul Malek from Miyazaki International University.",
+      "one_line_context": "This talk is presented by Mohammad Abdul Malek from Miyazaki International University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7822,11 +8069,11 @@
       "related_concepts": [
         "Food and Resource Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Conner Mullally from the University of Florida.",
+      "one_line_context": "This talk is presented by Conner Mullally from the University of Florida.",
       "ai_generated": true
     },
     "abstract": null,
-    "affiliation": "Food and Resource Economics Department at the University of Florida",
+    "affiliation": "University of Florida",
     "datetime_end": null,
     "datetime_start": "2026-02-06T00:00:00",
     "location": null,
@@ -7841,10 +8088,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Economics",
-        "Policy Integrity"
+        "Economics"
       ],
-      "one_line_context": "This talk is presented by Peter Howard, Economics Director at Policy Integrity, NYU.",
+      "one_line_context": "This talk is presented by Peter Howard from Policy Integrity, NYU.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7865,7 +8111,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Assistant Professor Wei Zhang from Virginia Tech.",
+      "one_line_context": "This talk is presented by Wei Zhang from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7886,7 +8132,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Wei Zhang from the Dept. of Agricultural and Applied Economics, Virginia Tech.",
+      "one_line_context": "This talk is presented by Wei Zhang from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7907,7 +8153,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Assistant Professor Shourish Chakravarty from Southern Piedmont AREC, Virginia Tech.",
+      "one_line_context": "This talk is presented by Shourish Chakravarty from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7949,7 +8195,7 @@
       "related_concepts": [
         "Finance"
       ],
-      "one_line_context": "This talk is presented by Professor of Finance Michel Robe from the University of Richmond.",
+      "one_line_context": "This talk is presented by Michel Robe from the University of Richmond.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7970,7 +8216,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Research Scientist Pratyoosh Kashyap from AAEC, VT.",
+      "one_line_context": "This talk is presented by Pratyoosh Kashyap from AAEC, VT.",
       "ai_generated": true
     },
     "abstract": null,
@@ -7989,10 +8235,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Economics",
-        "Pamplin"
+        "Economics"
       ],
-      "one_line_context": "This talk is presented by Professor Jian Ni from Pamplin/Econ, VT.",
+      "one_line_context": "This talk is presented by Jian Ni from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8013,7 +8258,7 @@
       "related_concepts": [
         "Economics"
       ],
-      "one_line_context": "This talk is presented by Assistant Professor Bo Zhou from Econ, VT.",
+      "one_line_context": "This talk is presented by Bo Zhou from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8034,7 +8279,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Job Market Candidate Yuanyuan Wen from AAEC, VT.",
+      "one_line_context": "This talk is presented by job market candidate Yuanyuan Wen from AAEC, VT.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8055,7 +8300,7 @@
       "related_concepts": [
         "Economics"
       ],
-      "one_line_context": "This talk is presented by Nandini Das from Econ, VT.",
+      "one_line_context": "This talk is presented by Nandini Das from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8076,7 +8321,7 @@
       "related_concepts": [
         "Agribusiness"
       ],
-      "one_line_context": "This talk is presented by Professor Tim Richards from Arizona State University.",
+      "one_line_context": "This talk is presented by Tim Richards from Arizona State University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8097,7 +8342,7 @@
       "related_concepts": [
         "Agricultural and Consumer Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Sarah Janzen from UIUC.",
+      "one_line_context": "This talk is presented by Sarah Janzen from the University of Illinois Urbana-Champaign.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8118,7 +8363,7 @@
       "related_concepts": [
         "Agricultural Economics"
       ],
-      "one_line_context": "This talk is presented by Professor Brady Deaton from the University of Guelph.",
+      "one_line_context": "This talk is presented by Brady Deaton from the University of Guelph.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8137,10 +8382,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Agricultural and Applied Economics",
-        "AgriVisions"
+        "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Professor Emeritus David Kohl from AAEC and AgriVisions, LLC.",
+      "one_line_context": "This talk is presented by David Kohl from Virginia Tech and AgriVisions, LLC.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8161,7 +8405,7 @@
       "related_concepts": [
         "Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Lala Ma from the University of Kentucky.",
+      "one_line_context": "This talk is presented by Lala Ma from the University of Kentucky.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8182,7 +8426,7 @@
       "related_concepts": [
         "Agricultural and Resource Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Dale Manning from UTK.",
+      "one_line_context": "This talk is presented by Dale Manning from the University of Tennessee, Knoxville.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8203,7 +8447,7 @@
       "related_concepts": [
         "Food and Resource Economics"
       ],
-      "one_line_context": "This talk is presented by Assistant Research Scientist Sungeun Yoon from the University of Florida.",
+      "one_line_context": "This talk is presented by Sungeun Yoon from the University of Florida.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8224,7 +8468,7 @@
       "related_concepts": [
         "Applied Economics and Management"
       ],
-      "one_line_context": "This talk is presented by Visiting Associate Professor Becca Jablonski from Cornell University.",
+      "one_line_context": "This talk is presented by Becca Jablonski from Cornell University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8243,10 +8487,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Agricultural Economics",
-        "Economics"
+        "Agricultural Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Diane Charlton from Montana State University.",
+      "one_line_context": "This talk is presented by Diane Charlton from Montana State University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8267,11 +8510,11 @@
       "related_concepts": [
         "Agricultural, Food and Resource Economics"
       ],
-      "one_line_context": "This talk is presented by Professor Titus Awokuse from Michigan State University.",
+      "one_line_context": "This talk is presented by Titus Awokuse from Michigan State University.",
       "ai_generated": true
     },
     "abstract": null,
-    "affiliation": "Agricultural, Food and Resource Economics, Michigan State University",
+    "affiliation": "Michigan State University",
     "datetime_end": null,
     "datetime_start": "2025-04-30T00:00:00",
     "location": null,
@@ -8435,7 +8678,7 @@
       "related_concepts": [
         "Agribusiness"
       ],
-      "one_line_context": "This talk is presented by Carola Grebitus from Arizona State University.",
+      "one_line_context": "This virtual talk is presented by Carola Grebitus from Arizona State University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8454,9 +8697,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Energy, Environment and Climate Action"
+        "Environmental Policy"
       ],
-      "one_line_context": "This talk is presented by Gwen DeBoe from the Victorian Department of Energy, Environment and Climate Action.",
+      "one_line_context": "This virtual talk is presented by Gwen DeBoe from the Victorian Department of Energy, Environment and Climate Action.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8517,7 +8760,7 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Environmental Economics"
+        "Applied Economics"
       ],
       "one_line_context": "This talk is presented by Rebecca Epanchin-Niell from the University of Maryland.",
       "ai_generated": true
@@ -8559,9 +8802,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Government and Public Service"
+        "Public Policy"
       ],
-      "one_line_context": "This talk is presented by Economist Eric Lewis from the Bush School of Government and Public Service at Texas A&M University.",
+      "one_line_context": "This talk is presented by Eric Lewis from Texas A&M University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8580,14 +8823,13 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Sustainability",
-        "Innovation"
+        "Sustainability"
       ],
-      "one_line_context": "This talk is presented by Assistant Professor Danae Hernandez-Cortez from Arizona State University.",
+      "one_line_context": "This talk is presented by Danae Hernandez-Cortez from Arizona State University.",
       "ai_generated": true
     },
     "abstract": null,
-    "affiliation": "School of Sustainability and the School for the Future of Innovation in Society at Arizona State University",
+    "affiliation": "Arizona State University",
     "datetime_end": null,
     "datetime_start": null,
     "location": null,
@@ -8604,7 +8846,7 @@
       "related_concepts": [
         "Agricultural and Resource Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Eric Edwards from North Carolina State University.",
+      "one_line_context": "This talk is presented by Eric Edwards from North Carolina State University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8625,7 +8867,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Minkyong Ko from the Virginia Tech Dept. of Agricultural and Applied Economics.",
+      "one_line_context": "This talk is presented by Minkyong Ko from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8644,7 +8886,7 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Agricultural and Applied Economics"
+        "Agricultural Economics"
       ],
       "one_line_context": "This talk is presented by Joshua Berning.",
       "ai_generated": true
@@ -8667,7 +8909,7 @@
       "related_concepts": [
         "Agricultural and Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Professor Mary Marchant from the Virginia Tech Dept. of Agricultural and Applied Economics.",
+      "one_line_context": "This talk is presented by Mary Marchant from Virginia Tech.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8686,9 +8928,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Agricultural, Environmental, and Development Economics"
+        "Applied Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Leah Bevis from Ohio State University.",
+      "one_line_context": "This talk is presented by Leah Bevis from Ohio State University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8709,7 +8951,7 @@
       "related_concepts": [
         "Food and Resource Economics"
       ],
-      "one_line_context": "This talk is presented by Associate Professor Di Fang from the University of Florida.",
+      "one_line_context": "This talk is presented by Di Fang from the University of Florida.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8728,9 +8970,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Agricultural and Applied Economics"
+        "Economics"
       ],
-      "one_line_context": "This talk is presented by 5th year Ph.D. Student Yang Cheng.",
+      "one_line_context": "This talk is presented by 5th year Ph.D. student Yang Cheng.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8751,7 +8993,7 @@
       "related_concepts": [
         "Natural Resources"
       ],
-      "one_line_context": "This talk is presented by Assistant Professor Siddharta Bora from West Virginia University.",
+      "one_line_context": "This talk is presented by Siddharta Bora from West Virginia University.",
       "ai_generated": true
     },
     "abstract": null,
@@ -8896,7 +9138,7 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Agricultural and Applied Economics"
+        "Applied Economics"
       ],
       "one_line_context": "This talk is presented by Elinor Benami from Virginia Tech.",
       "ai_generated": true
