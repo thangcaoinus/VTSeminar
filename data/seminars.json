@@ -16715,329 +16715,6 @@
     "id": "d529e5238ba5fa88"
   },
   {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods",
-        "Applied Mathematics"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": "Virginia Tech",
-    "datetime_end": "2026-12-07T13:15:00",
-    "datetime_start": "2026-12-07T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": "Mike Ackermann & Serkan Gugercin",
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "00cb530291514946"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-02-01T13:15:00",
-    "datetime_start": "2027-02-01T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "7ae78e07e4958b4d"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-02-08T13:15:00",
-    "datetime_start": "2027-02-08T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "96ef06ced2480eb2"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-02-15T13:15:00",
-    "datetime_start": "2027-02-15T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "11ad0f5f81753c15"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-02-22T13:15:00",
-    "datetime_start": "2027-02-22T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "d5a1315de149c873"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-03-01T13:15:00",
-    "datetime_start": "2027-03-01T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "43350e35f5e22626"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-03-15T13:15:00",
-    "datetime_start": "2027-03-15T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "b5ab87d204023e5e"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-03-22T13:15:00",
-    "datetime_start": "2027-03-22T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "97d7105f95a35476"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-03-29T13:15:00",
-    "datetime_start": "2027-03-29T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "671b2593838ef6a6"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-04-05T13:15:00",
-    "datetime_start": "2027-04-05T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "4cd5f41fc0692866"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-04-12T13:15:00",
-    "datetime_start": "2027-04-12T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "03682577e384fd24"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-04-19T13:15:00",
-    "datetime_start": "2027-04-19T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "a37184f4168817e0"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-04-26T13:15:00",
-    "datetime_start": "2027-04-26T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "61b27200dbf8d4e9"
-  },
-  {
-    "title": "Applied Numerical Analysis Seminar",
-    "annotations": {
-      "prerequisites": [
-        "Numerical Analysis"
-      ],
-      "related_concepts": [
-        "Numerical Methods"
-      ],
-      "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2027-05-03T13:15:00",
-    "datetime_start": "2027-05-03T12:15:00",
-    "location": "Math Commons Room (McBryde 455)",
-    "series": "Applied Numerical Analysis Seminar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "7b3d6c9f33a5bfa0"
-  },
-  {
     "title": "Geometry/Topology seminar",
     "annotations": {
       "prerequisites": [
@@ -17048,7 +16725,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17056,7 +16733,7 @@
     "datetime_end": "2026-12-08T17:00:00",
     "datetime_start": "2026-12-08T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17073,7 +16750,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17081,7 +16758,7 @@
     "datetime_end": "2027-01-19T17:00:00",
     "datetime_start": "2027-01-19T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17098,7 +16775,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17106,7 +16783,7 @@
     "datetime_end": "2027-01-26T17:00:00",
     "datetime_start": "2027-01-26T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17123,7 +16800,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17131,7 +16808,7 @@
     "datetime_end": "2027-02-02T17:00:00",
     "datetime_start": "2027-02-02T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17148,7 +16825,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17156,7 +16833,7 @@
     "datetime_end": "2027-02-09T17:00:00",
     "datetime_start": "2027-02-09T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17173,7 +16850,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17181,7 +16858,7 @@
     "datetime_end": "2027-02-16T17:00:00",
     "datetime_start": "2027-02-16T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17198,7 +16875,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17206,7 +16883,7 @@
     "datetime_end": "2027-02-23T17:00:00",
     "datetime_start": "2027-02-23T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17223,7 +16900,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17231,7 +16908,7 @@
     "datetime_end": "2027-03-02T17:00:00",
     "datetime_start": "2027-03-02T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17248,7 +16925,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17256,7 +16933,7 @@
     "datetime_end": "2027-03-09T17:00:00",
     "datetime_start": "2027-03-09T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17273,7 +16950,7 @@
         "Differential Geometry",
         "Algebraic Topology"
       ],
-      "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+      "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17281,7 +16958,7 @@
     "datetime_end": "2027-03-16T17:00:00",
     "datetime_start": "2027-03-16T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17295,18 +16972,18 @@
         "Analysis"
       ],
       "related_concepts": [
-        "Quantum Mechanics",
-        "Differential Equations"
+        "Applied Mathematics",
+        "Mathematical Physics"
       ],
-      "one_line_context": "This is an Analysis and Math Physics Seminar.",
+      "one_line_context": "This is a session of the Analysis and Math Physics Seminar.",
       "ai_generated": true
     },
-    "abstract": null,
+    "abstract": "Join the Analysis and Math Physics Seminar on Zoom: https://virginiatech.zoom.us/j/83756806647?pwd=GEN8GbgxKeUaLbUraVV5h6bkhRb2py.1",
     "affiliation": null,
     "datetime_end": "2026-12-09T17:00:00",
     "datetime_start": "2026-12-09T16:00:00",
     "location": "McB 455 (commons room)",
-    "series": "Department Calendar",
+    "series": "Analysis and Math Physics Seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -17317,13 +16994,13 @@
     "annotations": {
       "prerequisites": [
         "Coding Theory",
-        "Applied Algebra"
+        "Algebra"
       ],
       "related_concepts": [
-        "DNA Sequencing",
+        "Bioinformatics",
         "Error-Correcting Codes"
       ],
-      "one_line_context": "A talk on optimal codes for the DNA coverage depth problem.",
+      "one_line_context": "This talk discusses optimal codes designed for the DNA coverage depth problem.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17342,13 +17019,13 @@
     "annotations": {
       "prerequisites": [
         "Coding Theory",
-        "Combinatorics"
+        "Algebra"
       ],
       "related_concepts": [
-        "Network Coding",
-        "Algebraic Structures"
+        "Information Theory",
+        "Algebraic Combinatorics"
       ],
-      "one_line_context": "A talk exploring the service rate region of codes supporting designs.",
+      "one_line_context": "This talk explores the service rate region of codes supporting designs.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17369,9 +17046,10 @@
         "Numerical Analysis"
       ],
       "related_concepts": [
-        "Numerical Methods"
+        "Applied Mathematics",
+        "Scientific Computing"
       ],
-      "one_line_context": "Organizational meeting for the Applied Numerical Analysis Seminar.",
+      "one_line_context": "This is an organizational meeting for the Applied Numerical Analysis Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17392,10 +17070,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17416,10 +17094,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17440,10 +17118,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17464,10 +17142,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17488,10 +17166,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17512,10 +17190,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17536,10 +17214,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17560,10 +17238,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17584,10 +17262,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17608,10 +17286,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17632,10 +17310,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17656,10 +17334,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17680,10 +17358,10 @@
         "Abstract Algebra"
       ],
       "related_concepts": [
-        "Algebraic Geometry",
-        "Coding Theory"
+        "Algebra",
+        "Applied Mathematics"
       ],
-      "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+      "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17698,18 +17376,331 @@
     "id": "6867506fdb1f267d"
   },
   {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-02-01T13:15:00",
+    "datetime_start": "2027-02-01T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "7ae78e07e4958b4d"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-02-08T13:15:00",
+    "datetime_start": "2027-02-08T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "96ef06ced2480eb2"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-02-15T13:15:00",
+    "datetime_start": "2027-02-15T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "11ad0f5f81753c15"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-02-22T13:15:00",
+    "datetime_start": "2027-02-22T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "d5a1315de149c873"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-03-01T13:15:00",
+    "datetime_start": "2027-03-01T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "43350e35f5e22626"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-03-15T13:15:00",
+    "datetime_start": "2027-03-15T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "b5ab87d204023e5e"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-03-22T13:15:00",
+    "datetime_start": "2027-03-22T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "97d7105f95a35476"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-03-29T13:15:00",
+    "datetime_start": "2027-03-29T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "671b2593838ef6a6"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-04-05T13:15:00",
+    "datetime_start": "2027-04-05T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "4cd5f41fc0692866"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-04-12T13:15:00",
+    "datetime_start": "2027-04-12T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "03682577e384fd24"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-04-19T13:15:00",
+    "datetime_start": "2027-04-19T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "a37184f4168817e0"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-04-26T13:15:00",
+    "datetime_start": "2027-04-26T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "61b27200dbf8d4e9"
+  },
+  {
+    "title": "Applied Numerical Analysis Seminar",
+    "annotations": {
+      "prerequisites": [
+        "Numerical Analysis"
+      ],
+      "related_concepts": [
+        "Scientific Computing",
+        "Applied Mathematics"
+      ],
+      "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_end": "2027-05-03T13:15:00",
+    "datetime_start": "2027-05-03T12:15:00",
+    "location": "Math Commons Room (McBryde 455)",
+    "series": "Applied Numerical Analysis Seminar",
+    "speaker": null,
+    "department": "Mathematics",
+    "source_url": "https://math.vt.edu/calendar.html",
+    "id": "7b3d6c9f33a5bfa0"
+  },
+  {
     "title": "Codes, Graphs, and Iterative Algorithms for Quantum Error Correction",
     "annotations": {
       "prerequisites": [
         "Coding Theory",
-        "Linear Algebra"
+        "Graph Theory",
+        "Quantum Mechanics or Quantum Information"
       ],
       "related_concepts": [
         "Quantum Computing",
-        "Graph Theory",
-        "Iterative Algorithms"
+        "Error-Correcting Codes",
+        "Algorithms"
       ],
-      "one_line_context": "A talk on codes, graphs, and iterative algorithms for quantum error correction.",
+      "one_line_context": "This talk explores codes, graphs, and iterative algorithms used in quantum error correction.",
       "ai_generated": true
     },
     "abstract": null,

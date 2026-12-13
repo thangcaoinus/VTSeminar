@@ -14762,29 +14762,8 @@
       ]
     },
     "https://math.vt.edu/calendar.html": {
-      "hash": "7bb5993a732a62825a96ad776a1d2fa178ac7e3d22cb67f5c8cee92df9d48dae",
+      "hash": "d42e8f9c0c9bc516797bc2a4fbb7bcbac9d0fe2e593f9a139fa4ae05f6c53c6f",
       "talks": [
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [
-              "Numerical Analysis"
-            ],
-            "related_concepts": [
-              "Numerical Methods",
-              "Applied Mathematics"
-            ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": "Virginia Tech",
-          "datetime_end": "2026-12-07T13:15:00",
-          "datetime_start": "2026-12-07T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": "Mike Ackermann & Serkan Gugercin"
-        },
         {
           "title": "Geometry/Topology seminar",
           "annotations": {
@@ -14796,7 +14775,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14804,7 +14783,7 @@
           "datetime_end": "2026-12-08T17:00:00",
           "datetime_start": "2026-12-08T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -14815,18 +14794,18 @@
               "Analysis"
             ],
             "related_concepts": [
-              "Quantum Mechanics",
-              "Differential Equations"
+              "Applied Mathematics",
+              "Mathematical Physics"
             ],
-            "one_line_context": "This is an Analysis and Math Physics Seminar.",
+            "one_line_context": "This is a session of the Analysis and Math Physics Seminar.",
             "ai_generated": true
           },
-          "abstract": null,
+          "abstract": "Join the Analysis and Math Physics Seminar on Zoom: https://virginiatech.zoom.us/j/83756806647?pwd=GEN8GbgxKeUaLbUraVV5h6bkhRb2py.1",
           "affiliation": null,
           "datetime_end": "2026-12-09T17:00:00",
           "datetime_start": "2026-12-09T16:00:00",
           "location": "McB 455 (commons room)",
-          "series": "Department Calendar",
+          "series": "Analysis and Math Physics Seminar",
           "speaker": null
         },
         {
@@ -14840,7 +14819,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14848,7 +14827,7 @@
           "datetime_end": "2027-01-19T17:00:00",
           "datetime_start": "2027-01-19T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -14856,13 +14835,13 @@
           "annotations": {
             "prerequisites": [
               "Coding Theory",
-              "Applied Algebra"
+              "Algebra"
             ],
             "related_concepts": [
-              "DNA Sequencing",
+              "Bioinformatics",
               "Error-Correcting Codes"
             ],
-            "one_line_context": "A talk on optimal codes for the DNA coverage depth problem.",
+            "one_line_context": "This talk discusses optimal codes designed for the DNA coverage depth problem.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14878,13 +14857,13 @@
           "annotations": {
             "prerequisites": [
               "Coding Theory",
-              "Combinatorics"
+              "Algebra"
             ],
             "related_concepts": [
-              "Network Coding",
-              "Algebraic Structures"
+              "Information Theory",
+              "Algebraic Combinatorics"
             ],
-            "one_line_context": "A talk exploring the service rate region of codes supporting designs.",
+            "one_line_context": "This talk explores the service rate region of codes supporting designs.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14902,9 +14881,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Applied Mathematics",
+              "Scientific Computing"
             ],
-            "one_line_context": "Organizational meeting for the Applied Numerical Analysis Seminar.",
+            "one_line_context": "This is an organizational meeting for the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14926,7 +14906,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14934,7 +14914,7 @@
           "datetime_end": "2027-01-26T17:00:00",
           "datetime_start": "2027-01-26T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -14944,10 +14924,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14965,9 +14945,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14989,7 +14970,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14997,7 +14978,7 @@
           "datetime_end": "2027-02-02T17:00:00",
           "datetime_start": "2027-02-02T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15007,10 +14988,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15028,9 +15009,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15052,7 +15034,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15060,7 +15042,7 @@
           "datetime_end": "2027-02-09T17:00:00",
           "datetime_start": "2027-02-09T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15070,10 +15052,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15091,9 +15073,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15115,7 +15098,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15123,7 +15106,7 @@
           "datetime_end": "2027-02-16T17:00:00",
           "datetime_start": "2027-02-16T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15133,10 +15116,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15154,9 +15137,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15178,7 +15162,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15186,7 +15170,7 @@
           "datetime_end": "2027-02-23T17:00:00",
           "datetime_start": "2027-02-23T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15196,10 +15180,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15217,9 +15201,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15241,7 +15226,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15249,7 +15234,7 @@
           "datetime_end": "2027-03-02T17:00:00",
           "datetime_start": "2027-03-02T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15257,14 +15242,15 @@
           "annotations": {
             "prerequisites": [
               "Coding Theory",
-              "Linear Algebra"
+              "Graph Theory",
+              "Quantum Mechanics or Quantum Information"
             ],
             "related_concepts": [
               "Quantum Computing",
-              "Graph Theory",
-              "Iterative Algorithms"
+              "Error-Correcting Codes",
+              "Algorithms"
             ],
-            "one_line_context": "A talk on codes, graphs, and iterative algorithms for quantum error correction.",
+            "one_line_context": "This talk explores codes, graphs, and iterative algorithms used in quantum error correction.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15286,7 +15272,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15294,7 +15280,7 @@
           "datetime_end": "2027-03-09T17:00:00",
           "datetime_start": "2027-03-09T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15304,9 +15290,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15328,7 +15315,7 @@
               "Differential Geometry",
               "Algebraic Topology"
             ],
-            "one_line_context": "This is a seminar talk in the Geometry/Topology seminar series.",
+            "one_line_context": "This is a seminar talk focusing on topics related to geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15336,7 +15323,7 @@
           "datetime_end": "2027-03-16T17:00:00",
           "datetime_start": "2027-03-16T16:00:00",
           "location": "McB 563",
-          "series": "Department Calendar",
+          "series": "Geometry/Topology seminar",
           "speaker": null
         },
         {
@@ -15346,10 +15333,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15367,9 +15354,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15387,10 +15375,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15408,9 +15396,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15428,10 +15417,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15449,9 +15438,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15469,10 +15459,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15490,9 +15480,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15510,10 +15501,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15531,9 +15522,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15551,10 +15543,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15572,9 +15564,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15592,10 +15585,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15613,9 +15606,10 @@
               "Numerical Analysis"
             ],
             "related_concepts": [
-              "Numerical Methods"
+              "Scientific Computing",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Numerical Analysis Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Numerical Analysis Seminar.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15633,10 +15627,10 @@
               "Abstract Algebra"
             ],
             "related_concepts": [
-              "Algebraic Geometry",
-              "Coding Theory"
+              "Algebra",
+              "Applied Mathematics"
             ],
-            "one_line_context": "This is a seminar talk in the Applied Algebra Seminar series.",
+            "one_line_context": "This is a regular session of the Applied Algebra Seminar.",
             "ai_generated": true
           },
           "abstract": null,
