@@ -16715,28 +16715,6 @@
     "id": "d529e5238ba5fa88"
   },
   {
-    "title": "AMPS",
-    "annotations": {
-      "prerequisites": [],
-      "related_concepts": [
-        "Analysis",
-        "Mathematical Physics"
-      ],
-      "one_line_context": "This is a seminar session on analysis and mathematical physics.",
-      "ai_generated": true
-    },
-    "abstract": null,
-    "affiliation": null,
-    "datetime_end": "2026-12-09T17:00:00",
-    "datetime_start": "2026-12-09T16:00:00",
-    "location": "McB 455 (commons room)",
-    "series": "Department Calendar",
-    "speaker": null,
-    "department": "Mathematics",
-    "source_url": "https://math.vt.edu/calendar.html",
-    "id": "32d33d08482e4eb5"
-  },
-  {
     "title": "Geometry/Topology seminar",
     "annotations": {
       "prerequisites": [],
@@ -16744,7 +16722,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16752,7 +16730,7 @@
     "datetime_end": "2027-01-19T17:00:00",
     "datetime_start": "2027-01-19T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16766,7 +16744,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16774,7 +16752,7 @@
     "datetime_end": "2027-01-26T17:00:00",
     "datetime_start": "2027-01-26T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16788,7 +16766,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16796,7 +16774,7 @@
     "datetime_end": "2027-02-02T17:00:00",
     "datetime_start": "2027-02-02T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16810,7 +16788,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16818,7 +16796,7 @@
     "datetime_end": "2027-02-09T17:00:00",
     "datetime_start": "2027-02-09T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16832,7 +16810,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16840,7 +16818,7 @@
     "datetime_end": "2027-02-16T17:00:00",
     "datetime_start": "2027-02-16T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16854,7 +16832,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16862,7 +16840,7 @@
     "datetime_end": "2027-02-23T17:00:00",
     "datetime_start": "2027-02-23T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16876,7 +16854,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16884,7 +16862,7 @@
     "datetime_end": "2027-03-02T17:00:00",
     "datetime_start": "2027-03-02T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16898,7 +16876,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16906,7 +16884,7 @@
     "datetime_end": "2027-03-09T17:00:00",
     "datetime_start": "2027-03-09T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16920,7 +16898,7 @@
         "Geometry",
         "Topology"
       ],
-      "one_line_context": "This is a seminar meeting focusing on geometry and topology.",
+      "one_line_context": "This is a seminar on topics in geometry and topology.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16928,7 +16906,7 @@
     "datetime_end": "2027-03-16T17:00:00",
     "datetime_start": "2027-03-16T16:00:00",
     "location": "McB 563",
-    "series": "Department Calendar",
+    "series": "Geometry/Topology seminar",
     "speaker": null,
     "department": "Mathematics",
     "source_url": "https://math.vt.edu/calendar.html",
@@ -16939,11 +16917,10 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Coding Theory",
-        "DNA Sequencing",
-        "Applied Algebra"
+        "Coding theory",
+        "DNA coverage depth"
       ],
-      "one_line_context": "This talk discusses optimal codes for addressing the DNA coverage depth problem.",
+      "one_line_context": "A talk on optimal codes for solving the DNA coverage depth problem.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16962,11 +16939,10 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Coding Theory",
-        "Service Rate",
-        "Applied Algebra"
+        "Coding theory",
+        "Service rate region"
       ],
-      "one_line_context": "This talk explores the service rate region of codes that support designs.",
+      "one_line_context": "A talk discussing the service rate region of codes that support designs.",
       "ai_generated": true
     },
     "abstract": null,
@@ -16985,9 +16961,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is an organizational meeting for the Applied Numerical Analysis Seminar.",
+      "one_line_context": "An organizational meeting for the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17006,9 +16982,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17027,9 +17003,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17048,9 +17024,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17069,9 +17045,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17090,9 +17066,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17111,9 +17087,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17132,9 +17108,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17153,9 +17129,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17174,9 +17150,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17195,9 +17171,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17216,9 +17192,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17237,9 +17213,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17258,9 +17234,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Applied Algebra"
+        "Applied algebra"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Algebra Seminar series.",
+      "one_line_context": "A regular meeting of the applied algebra seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17279,9 +17255,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17300,9 +17276,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17321,9 +17297,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17342,9 +17318,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17363,9 +17339,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17384,9 +17360,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17405,9 +17381,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17426,9 +17402,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17447,9 +17423,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17468,9 +17444,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17489,9 +17465,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17510,9 +17486,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17531,9 +17507,9 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Numerical Analysis"
+        "Numerical analysis"
       ],
-      "one_line_context": "This is a seminar meeting for the Applied Numerical Analysis Seminar series.",
+      "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
       "ai_generated": true
     },
     "abstract": null,
@@ -17552,12 +17528,12 @@
     "annotations": {
       "prerequisites": [],
       "related_concepts": [
-        "Quantum Error Correction",
-        "Coding Theory",
-        "Graph Theory",
-        "Iterative Algorithms"
+        "Quantum error correction",
+        "Codes",
+        "Graphs",
+        "Iterative algorithms"
       ],
-      "one_line_context": "This talk explores codes, graphs, and iterative algorithms used in quantum error correction.",
+      "one_line_context": "A talk on codes, graphs, and iterative algorithms used for quantum error correction.",
       "ai_generated": true
     },
     "abstract": null,
