@@ -500,182 +500,140 @@
     "id": "423e893d7c7317b4"
   },
   {
-    "title": "Getting Acquainted at The Maroon Door",
+    "title": "TBA",
     "annotations": {
       "prerequisites": [],
-      "related_concepts": [
-        "Networking",
-        "Graduate research",
-        "Statistics community"
-      ],
-      "one_line_context": "An informal welcome gathering for graduate students and faculty to share goals, research interests, and hobbies.",
-      "ai_generated": true
-    },
-    "abstract": "Join us for snacks, drinks, and conversation as we get to know each other better. We’ve reserved the bar area, so we’ll be comfortably inside if it’s too warm/wet outside. We’ll go around and introduce ourselves. Graduate students and faculty, please be ready to share: Your 5-year goal, your current research interests, and a hobby you enjoy",
-    "affiliation": null,
-    "datetime_start": "2026-09-04T00:00:00",
-    "location": "The Maroon Door, 418 N Main St, Blacksburg, VA 24060",
-    "series": "Colloquium",
-    "speaker": null,
-    "department": "Statistics",
-    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "332e715cac6408e2"
-  },
-  {
-    "title": "Continuous-space occupancy models",
-    "annotations": {
-      "prerequisites": [
-        "Spatial statistics",
-        "Bayesian methods",
-        "Markov chain Monte Carlo (MCMC)"
-      ],
-      "related_concepts": [
-        "Ecological modeling",
-        "Gaussian processes",
-        "Species distribution"
-      ],
-      "one_line_context": "This talk presents a new class of spatial occupancy models using clipped Gaussian processes to analyze species distributions in continuous space.",
-      "ai_generated": true
-    },
-    "abstract": "Occupancy models are commonly used to infer species distributions over large spatial extents while accounting for imperfect detection. Current approaches, however, are unable to model species occurrence over continuous spatial domains while accounting for the discrete spatial domain of the observed data. We develop a new class of spatial occupancy models that embeds a change of spatial support between the observed data and occurrence process. We use a clipped Gaussian process to represent species occurrence in continuous space which can provide inferences at a finer resolution than the observed occupancy data. Our approach is beneficial because it allows for more realistic models of species occurrence, can account for species occurring in only a portion of a surveyed site, and can relate detection probabilities to these within-site occurrence proportions. We show how our model can be fit using Bayesian methods and develop a computationally efficient MCMC algorithm. We also show how our framework can be extended to handle multiple years of data to learn about species occupancy dynamics in continuous space. We demonstrate our model using simulated data and compare our approach to alternative spatial occupancy models. We also use our model to analyze ovenbird occurrence data collected in New Hampshire, USA.",
-    "affiliation": "University of Missouri",
-    "datetime_start": "2026-09-18T00:00:00",
-    "location": "300 Seitz",
-    "series": "Colloquium",
-    "speaker": "Wilson Wright",
-    "department": "Statistics",
-    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "7123c9d277c7aed9"
-  },
-  {
-    "title": "Understanding CNN Efficiency: Statistical Generative Models for Unstructured Image Data",
-    "annotations": {
-      "prerequisites": [
-        "Statistical learning theory",
-        "Convolutional Neural Networks",
-        "Probability and statistics"
-      ],
-      "related_concepts": [
-        "Image analysis",
-        "Generative models",
-        "Computer vision"
-      ],
-      "one_line_context": "This talk introduces statistical generative models to analyze the theoretical efficiency and approximation capabilities of Convolutional Neural Networks in image analysis.",
-      "ai_generated": true
-    },
-    "abstract": "Convolutional Neural Networks (CNNs) are foundational in modern image analysis due to their ability to efficiently learn feature representations. However, theoretical understanding of their efficiency remains limited, largely due to inadequate modeling of image structures and their interaction with CNNs. To address this, we introduce novel statistical generative models (SGMs) that decompose images into task-relevant signals and noise, capturing the complexities of natural image data. Based on these SGMs, we propose a feature mapping approach (FMA) to characterize the transformation from raw image data to feature vectors. We analyze CNNs' approximation capabilities, their adaptation to low-dimensional structures, and their efficiency in vision tasks, ultimately developing statistical learning theories for CNN-based image analysis. Our findings reveal the challenges inherent in vision tasks and highlight CNNs' remarkable efficiency in addressing them, providing new insights into their theoretical and practical capabilities. This is based on the joint work with Dr. Guohao Shen.",
-    "affiliation": "University of North Carolina at Chapel Hill",
-    "datetime_start": "2026-09-25T00:00:00",
-    "location": "300 Seitz",
-    "series": "Colloquium",
-    "speaker": "Hongtu Zhu",
-    "department": "Statistics",
-    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "d54a0e7d11a09e6f"
-  },
-  {
-    "title": "ML/AI-accelerated autonomous experimentation with digital twins: a statistician's playground",
-    "annotations": {
-      "prerequisites": [
-        "Machine learning",
-        "Bayesian statistics",
-        "Optimization"
-      ],
-      "related_concepts": [
-        "Digital twins",
-        "Autonomous scientific experimentation",
-        "Physics-informed machine learning"
-      ],
-      "one_line_context": "This talk explores how physics-informed machine learning and digital twins can accelerate autonomous scientific experimentation.",
-      "ai_generated": true
-    },
-    "abstract": "An emerging use of ML/AI in science is autonomous scientific experimentation, which has shown promise for self-driving laboratories in, e.g., material and biotech engineering. This automation is fueled by the rise of \"digital twin\" simulators that enable reliable virtual experimentation of complex physical systems. One bottleneck, however, is the time-intensive nature of virtual experiments, which can take thousands of CPU hours to perform on a supercomputer. In this talk, we explore several ways that ML/AI can accelerate autonomous experimentation for timely scientific decision-making. The first is the use of physics-informed ML/AI models that incorporate known physics, e.g., boundary information, to enhance model learning from experimental data. The second is the use of ML/AI-enhanced optimization solvers to effectively design experimental runs for complex high-dimensional systems. Time permitting, the third is the use of robust transfer learning models that effectively transfer information from existing literature (e.g., extracted via large language models) to guide experimentation. We explore the effectiveness of these approaches in ongoing scientific collaborations.",
-    "affiliation": "Duke University",
-    "datetime_start": "2026-10-23T00:00:00",
-    "location": "145 Steger",
-    "series": "Colloquium",
-    "speaker": "Simon Mak",
-    "department": "Statistics",
-    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "9138b2e45cf99fad"
-  },
-  {
-    "title": "Statistical Foundations of Deep Learning: Toward Efficient and Trustworthy AI",
-    "annotations": {
-      "prerequisites": [
-        "Statistical modeling",
-        "Bayesian methodology",
-        "Deep learning"
-      ],
-      "related_concepts": [
-        "Variational inference",
-        "Uncertainty quantification",
-        "Trustworthy AI"
-      ],
-      "one_line_context": "This talk provides a statistical perspective on deep learning, highlighting Bayesian neural networks and computational efficiency to build trustworthy AI.",
-      "ai_generated": true
-    },
-    "abstract": "Deep learning has transformed modern artificial intelligence through increasingly flexible models, large datasets, and scalable computation. For statisticians, however, its rapid development raises fundamental questions about statistical modeling, inference, theory, and computational efficiency. In this talk, we present a statistical perspective on deep learning, focusing on Bayesian neural networks, variational inference, theoretical validation, and structurally sparse deep networks. We discuss how statistical modeling and optimization can provide theoretical guarantees, quantify approximation effects, and produce more efficient deep-learning models without substantial loss of predictive performance. Applications to high-dimensional and complex data illustrate the role of statistical methodology in developing reliable and computationally efficient AI. More broadly, the talk explores how statistical theory, machine learning, and optimization can work together to build more principled and trustworthy AI.",
-    "affiliation": "Michigan State University",
-    "datetime_start": "2026-10-30T00:00:00",
-    "location": "300 Seitz",
-    "series": "Colloquium",
-    "speaker": "Taps Maiti",
-    "department": "Statistics",
-    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "0191088ceb49a840"
-  },
-  {
-    "title": "Careers and Research Opportunities in the Pharmaceutical Industry: A Panel Discussion",
-    "annotations": {
-      "prerequisites": [
-        "Statistics"
-      ],
-      "related_concepts": [
-        "Pharmaceutical industry",
-        "Biostatistics",
-        "Industry career paths"
-      ],
-      "one_line_context": "A panel discussion with industry experts on statistics careers and research opportunities in the pharmaceutical sector.",
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
       "ai_generated": true
     },
     "abstract": null,
     "affiliation": null,
-    "datetime_start": "2026-11-06T00:00:00",
-    "location": null,
+    "datetime_start": "2027-02-05T14:30:00-05:00",
     "series": "Colloquium",
-    "speaker": "Christian Johnson, Lisa Lupinacci, J. Brooke Marshall",
+    "speaker": "Jon Stallrich",
     "department": "Statistics",
     "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "36bd2c5621b00d44"
+    "id": "e23472065e70d2e5"
   },
   {
-    "title": "Early-stopped aggregation: Adaptive inference with computational efficiency",
+    "title": "TBA",
     "annotations": {
-      "prerequisites": [
-        "Mathematical Statistics",
-        "Bayesian Inference",
-        "Asymptotic Theory"
-      ],
-      "related_concepts": [
-        "Model Selection",
-        "Variational Bayes",
-        "Frequentist Penalization",
-        "Computational Efficiency"
-      ],
-      "one_line_context": "This talk introduces early-stopped aggregation as a computationally efficient framework for adaptive statistical inference in both Bayesian and frequentist settings.",
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
       "ai_generated": true
     },
-    "abstract": "When considering a model selection or, more generally, an aggregation approach for adaptive statistical inference, it is often necessary to compute estimators over a wide range of model complexities including unnecessarily large models even when the true data-generating process is relatively simple, due to the lack of prior knowledge. This requirement can lead to substantial computational inefficiency. In this work, we propose a novel framework for efficient model aggregation called the early-stopped aggregation (ESA): instead of computing and aggregating estimators for all candidate models, we compute only a small number of simpler ones using an early-stopping criterion and aggregate only these for final inference. Our framework is versatile and applies to both Bayesian model selection, in particular, within the variational Bayes framework, and frequentist estimation, including a general penalized estimation setting. We investigate adaptive optimal property of the ESA approach across three learning paradigms. We first show that ESA achieves optimal adaptive contraction rates in the variational Bayes setting under mild conditions. We extend this result to variational empirical Bayes, where prior hyperparameters are chosen in a data-dependent manner. In addition, we apply the ESA approach to frequentist aggregation including both penalization-based and sample-splitting implementations, and establish corresponding theory. As we demonstrate, there is a clear unification between early-stopped Bayes and frequentist penalized aggregation, with a common \"energy\" functional comprising a data-fitting term and a complexity-control term that drives both procedures. We further present several applications and numerical studies that highlight the efficiency and strong performance of the proposed approach.",
-    "affiliation": "University of Maryland",
-    "datetime_end": null,
-    "datetime_start": "2026-11-13T00:00:00",
-    "location": "300 Seitz",
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-02-26T14:30:00-05:00",
     "series": "Colloquium",
-    "speaker": "Lizhen Lin",
+    "speaker": "Katherine Ensor",
     "department": "Statistics",
     "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
-    "id": "0bd37f565b209cff"
+    "id": "73e3e993bfc6db0d"
+  },
+  {
+    "title": "TBA",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-03-05T14:30:00-05:00",
+    "series": "Colloquium",
+    "speaker": "Rob Deardon",
+    "department": "Statistics",
+    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
+    "id": "1718fbfeaeb9d41a"
+  },
+  {
+    "title": "TBA",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-03-19T14:30:00-05:00",
+    "series": "Colloquium",
+    "speaker": "Guang Cheng",
+    "department": "Statistics",
+    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
+    "id": "5c3939d443eff79b"
+  },
+  {
+    "title": "TBA",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-04-02T14:30:00-05:00",
+    "series": "Colloquium",
+    "speaker": "Lorin Crawford",
+    "department": "Statistics",
+    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
+    "id": "aba8d21ee0b9cf17"
+  },
+  {
+    "title": "TBA",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-04-09T14:30:00-05:00",
+    "series": "Colloquium",
+    "speaker": "Mevin Hooten",
+    "department": "Statistics",
+    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
+    "id": "e31fc7a1c9c184b6"
+  },
+  {
+    "title": "TBA",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-04-23T14:30:00-05:00",
+    "series": "Colloquium",
+    "speaker": "Lance Fiondella",
+    "department": "Statistics",
+    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
+    "id": "375a18831cd2a9eb"
+  },
+  {
+    "title": "TBA",
+    "annotations": {
+      "prerequisites": [],
+      "related_concepts": [],
+      "one_line_context": "This is a scheduled colloquium talk with details yet to be announced.",
+      "ai_generated": true
+    },
+    "abstract": null,
+    "affiliation": null,
+    "datetime_start": "2027-04-30T14:30:00-05:00",
+    "series": "Colloquium",
+    "speaker": "Hyunwoong Chang",
+    "department": "Statistics",
+    "source_url": "https://www.stat.vt.edu/about/colloquium-schedule.html",
+    "id": "cba8c13ca36f48c0"
   },
   {
     "title": "Generalized Rothe diagrams for orthogonal roots",
