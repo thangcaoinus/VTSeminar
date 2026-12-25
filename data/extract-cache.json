@@ -14735,7 +14735,7 @@
       ]
     },
     "https://math.vt.edu/calendar.html": {
-      "hash": "1e0c439b623d8c0e41dcc14d65b590dda56b3497de2bffd17e5b5a69c73d23c5",
+      "hash": "563840cc209ee19fa304084a3b7cbe22386ecb2e50902a7afa6559b9e61ad098",
       "talks": [
         {
           "title": "Geometry/Topology seminar",
@@ -14745,7 +14745,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14753,18 +14753,21 @@
           "datetime_end": "2027-01-19T17:00:00",
           "datetime_start": "2027-01-19T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
           "title": "Optimal Codes for the DNA Coverage Depth Problem",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Coding theory",
-              "DNA coverage depth"
+            "prerequisites": [
+              "Coding Theory",
+              "Applied Algebra"
             ],
-            "one_line_context": "A talk on optimal codes for solving the DNA coverage depth problem.",
+            "related_concepts": [
+              "DNA Sequencing",
+              "Error-Correcting Codes"
+            ],
+            "one_line_context": "This talk discusses optimal codes designed for the DNA coverage depth problem.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14778,12 +14781,15 @@
         {
           "title": "The Service Rate Region of Codes Supporting Designs",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Coding theory",
-              "Service rate region"
+            "prerequisites": [
+              "Coding Theory",
+              "Applied Algebra"
             ],
-            "one_line_context": "A talk discussing the service rate region of codes that support designs.",
+            "related_concepts": [
+              "Network Coding",
+              "Combinatorial Designs"
+            ],
+            "one_line_context": "This talk examines the service rate region of codes that support combinatorial designs.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14795,24 +14801,6 @@
           "speaker": "Andrea Di Gusto"
         },
         {
-          "title": "Applied Numerical Analysis Seminar (Organizational Meeting)",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "An organizational meeting for the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-01-25T13:15:00",
-          "datetime_start": "2027-01-25T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
           "title": "Geometry/Topology seminar",
           "annotations": {
             "prerequisites": [],
@@ -14820,7 +14808,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14828,43 +14816,7 @@
           "datetime_end": "2027-01-26T17:00:00",
           "datetime_start": "2027-01-26T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-01-28T11:00:00",
-          "datetime_start": "2027-01-28T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-02-01T13:15:00",
-          "datetime_start": "2027-02-01T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -14875,7 +14827,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14883,44 +14835,28 @@
           "datetime_end": "2027-02-02T17:00:00",
           "datetime_start": "2027-02-02T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
           "title": "Applied Algebra Seminar",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
+            "prerequisites": [
+              "Abstract Algebra"
             ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
+            "related_concepts": [
+              "Applied Algebra"
+            ],
+            "one_line_context": "This is an applied algebra seminar presentation.",
             "ai_generated": true
           },
           "abstract": null,
-          "affiliation": null,
+          "affiliation": "Northeastern University",
           "datetime_end": "2027-02-04T11:00:00",
           "datetime_start": "2027-02-04T10:00:00",
           "location": "118 Steger Hall",
           "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-02-08T13:15:00",
-          "datetime_start": "2027-02-08T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
+          "speaker": "Ken Duffy"
         },
         {
           "title": "Geometry/Topology seminar",
@@ -14930,7 +14866,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14938,44 +14874,30 @@
           "datetime_end": "2027-02-09T17:00:00",
           "datetime_start": "2027-02-09T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
-          "title": "Applied Algebra Seminar",
+          "title": "Schur Saturation and the Clifford Ceiling in Qudit CSS Codes",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
+            "prerequisites": [
+              "Quantum Information Theory",
+              "Linear Algebra"
             ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
+            "related_concepts": [
+              "Quantum Error Correction",
+              "CSS Codes"
+            ],
+            "one_line_context": "This talk explores Schur saturation and the Clifford ceiling in relation to qudit CSS codes.",
             "ai_generated": true
           },
           "abstract": null,
-          "affiliation": null,
+          "affiliation": "Instituto Politécnico Nacional",
           "datetime_end": "2027-02-11T11:00:00",
           "datetime_start": "2027-02-11T10:00:00",
           "location": "118 Steger Hall",
           "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-02-15T13:15:00",
-          "datetime_start": "2027-02-15T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
+          "speaker": "José Alberto Guzmán Vega"
         },
         {
           "title": "Geometry/Topology seminar",
@@ -14985,7 +14907,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -14993,43 +14915,7 @@
           "datetime_end": "2027-02-16T17:00:00",
           "datetime_start": "2027-02-16T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-02-18T11:00:00",
-          "datetime_start": "2027-02-18T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-02-22T13:15:00",
-          "datetime_start": "2027-02-22T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15040,7 +14926,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15048,43 +14934,7 @@
           "datetime_end": "2027-02-23T17:00:00",
           "datetime_start": "2027-02-23T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-02-25T11:00:00",
-          "datetime_start": "2027-02-25T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-03-01T13:15:00",
-          "datetime_start": "2027-03-01T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15095,7 +14945,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15103,20 +14953,21 @@
           "datetime_end": "2027-03-02T17:00:00",
           "datetime_start": "2027-03-02T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
           "title": "Codes, Graphs, and Iterative Algorithms for Quantum Error Correction",
           "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Quantum error correction",
-              "Codes",
-              "Graphs",
-              "Iterative algorithms"
+            "prerequisites": [
+              "Coding Theory",
+              "Graph Theory"
             ],
-            "one_line_context": "A talk on codes, graphs, and iterative algorithms used for quantum error correction.",
+            "related_concepts": [
+              "Quantum Error Correction",
+              "Iterative Algorithms"
+            ],
+            "one_line_context": "This talk covers codes, graphs, and iterative algorithms used in quantum error correction.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15135,7 +14986,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15143,25 +14994,7 @@
           "datetime_end": "2027-03-09T17:00:00",
           "datetime_start": "2027-03-09T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-03-15T13:15:00",
-          "datetime_start": "2027-03-15T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
+          "series": "Department Calendar",
           "speaker": null
         },
         {
@@ -15172,7 +15005,7 @@
               "Geometry",
               "Topology"
             ],
-            "one_line_context": "This is a seminar on topics in geometry and topology.",
+            "one_line_context": "This is a seminar session focusing on geometry and topology.",
             "ai_generated": true
           },
           "abstract": null,
@@ -15180,277 +15013,7 @@
           "datetime_end": "2027-03-16T17:00:00",
           "datetime_start": "2027-03-16T16:00:00",
           "location": "McB 563",
-          "series": "Geometry/Topology seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-03-18T11:00:00",
-          "datetime_start": "2027-03-18T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-03-22T13:15:00",
-          "datetime_start": "2027-03-22T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-03-25T11:00:00",
-          "datetime_start": "2027-03-25T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-03-29T13:15:00",
-          "datetime_start": "2027-03-29T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-01T11:00:00",
-          "datetime_start": "2027-04-01T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-05T13:15:00",
-          "datetime_start": "2027-04-05T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-08T11:00:00",
-          "datetime_start": "2027-04-08T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-12T13:15:00",
-          "datetime_start": "2027-04-12T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-15T11:00:00",
-          "datetime_start": "2027-04-15T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-19T13:15:00",
-          "datetime_start": "2027-04-19T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-22T11:00:00",
-          "datetime_start": "2027-04-22T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-26T13:15:00",
-          "datetime_start": "2027-04-26T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-04-29T11:00:00",
-          "datetime_start": "2027-04-29T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Numerical Analysis Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Numerical analysis"
-            ],
-            "one_line_context": "A regular meeting of the applied numerical analysis seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-05-03T13:15:00",
-          "datetime_start": "2027-05-03T12:15:00",
-          "location": "Math Commons Room (McBryde 455)",
-          "series": "Applied Numerical Analysis Seminar",
-          "speaker": null
-        },
-        {
-          "title": "Applied Algebra Seminar",
-          "annotations": {
-            "prerequisites": [],
-            "related_concepts": [
-              "Applied algebra"
-            ],
-            "one_line_context": "A regular meeting of the applied algebra seminar.",
-            "ai_generated": true
-          },
-          "abstract": null,
-          "affiliation": null,
-          "datetime_end": "2027-05-06T11:00:00",
-          "datetime_start": "2027-05-06T10:00:00",
-          "location": "118 Steger Hall",
-          "series": "Applied Algebra Seminar",
+          "series": "Department Calendar",
           "speaker": null
         }
       ]
