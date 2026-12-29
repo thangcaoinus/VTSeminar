@@ -15017,6 +15017,199 @@
           "speaker": null
         }
       ]
+    },
+    "https://ise.vt.edu/seminars.html": {
+      "hash": "935a945b2dfeba9420c6901f0352532ec62845989500bb8c74c695398002658d",
+      "talks": [
+        {
+          "title": "Metal Additive Manufacturing Via Jetting of Molten Metal Droplets",
+          "annotations": {
+            "prerequisites": [
+              "Additive manufacturing",
+              "Materials science"
+            ],
+            "related_concepts": [
+              "Molten metal jetting",
+              "Multi-physics simulations",
+              "Process monitoring"
+            ],
+            "one_line_context": "This talk presents molten metal jetting as an emerging metal additive manufacturing technology to reduce equipment, material, and fabrication costs.",
+            "ai_generated": true
+          },
+          "abstract": "In contrast to the rapid rise in usage of inexpensive desktop 3D printers, industrial adoption of metal additive manufacturing (AM) technologies has largely been limited to the aerospace and biomedical sectors over the past 20 years. The primary reasons for this are the high cost of equipment (often >$1M), the high cost of metal powder (5X-10X higher than ingot/bar material), the relatively low print speeds (hours to days per part), and environmental health and safety concerns about metal powders. This talk will present an emerging metal AM technology, called molten metal jetting (MMJ), which has the potential to address many of these challenges. MMJ ejects droplets of molten metal from nozzles towards a moving build platform where they land, spread out, cool down, and solidify to form the shape of the desired component. The process can use inexpensive ingot, rod, or wire as the feedstock material, thus significantly lowering part cost. This talk will highlight several multidisciplinary MMJ R&D efforts aimed at increasing print speed and part quality while lowering overall fabrication costs. One such effort involves the recent demonstration of coordinated multi-nozzle droplet jetting that enables significant reductions in part fabrication time with no loss of achievable feature size. Another research thrust involves multi-physics simulations of molten metal droplet ejection with an aim towards increasing the achievable jetting frequency and print speed. Lastly, part quality is of utmost concern for industrial applications. Research involving closed-loop process monitoring and control with high-speed multi-nozzle droplet jetting will be presented.",
+          "affiliation": "Rochester Institute of Technology",
+          "datetime_end": null,
+          "datetime_start": "2025-10-24T12:20:00",
+          "location": "Durham Hall 261 (or via Zoom ID: 540 231 0261)",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Denis Cormier"
+        },
+        {
+          "title": "Probing-enhanced stochastic programming",
+          "annotations": {
+            "prerequisites": [
+              "Stochastic programming",
+              "Optimization"
+            ],
+            "related_concepts": [
+              "Branch-and-bound",
+              "Facility location problem",
+              "Uncertainty"
+            ],
+            "one_line_context": "This talk discusses a three-stage optimization model and branch-and-bound approach for stochastic programs involving probing actions to gather random variable information.",
+            "ai_generated": true
+          },
+          "abstract": "We consider a two-stage stochastic program where the decision-maker has the opportunity to obtain information about the distribution of the random variables X through a set of discrete actions that we refer to as probing. Probing allows the decision-maker to observe components of a random vector Y that is jointly-distributed with X. We propose a three-stage optimization model for this problem, where the first-stage variables select components of Y to observe. In the case that X and Y have finite support, a model of Goel and Grossmann can be applied to obtain a formulation of this problem whose size is proportional to the square of cardinality of the sample space of the random variables. We propose to solve the model using bounds obtained from an information-based relaxation, combined with a branching scheme that enforces the consistency of decisions with observed information. The branch-and-bound approach can naturally be combined with sampling in order to estimate both lower and upper bounds on the optimal solution value even for problems with continuous distribution. We demonstrate the approach on instances of a stochastic facility location problem. This is joint work with Zhichao Ma, Jeff Linderoth, Youngdae Kim, and Logan Matthews.",
+          "affiliation": "University of Wisconsin-Madison",
+          "datetime_end": null,
+          "datetime_start": "2025-10-10T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Jim Luedtke"
+        },
+        {
+          "title": "Multi-paradigm, Online, Hierarchical Simulation and Decision Models for Planning and Control of Complex Systems",
+          "annotations": {
+            "prerequisites": [
+              "Simulation modeling",
+              "System dynamics"
+            ],
+            "related_concepts": [
+              "Discrete event simulation",
+              "Agent-based modeling",
+              "Smart manufacturing"
+            ],
+            "one_line_context": "This talk introduces multi-paradigm, hierarchical, and online simulation approaches to support planning and control in complex systems.",
+            "ai_generated": true
+          },
+          "abstract": "In this talk, multi-paradigm, hierarchical, and online simulations will be introduced and discussed to support planning and control of complex systems. First, an overview of multi-paradigm simulations, such as discrete event simulation (DES), agent-based modeling (ABM), system dynamics (SD), and physics-based simulation will be provided. While the goal of these modeling paradigms is the same (i.e. representing a real system validly and credibly), key characteristics and differences will be explained. Second, an online simulation-based planning and control (SPC) approach is introduced, where a fast-running DES simulation is used as a predictive tool to evaluate decision alternatives at the planning stage, and the same DES model (a twin-simulation running in real-time) is used as a task generator to drive a real system at the control stage. Third, an extension of SPC to a highly complex system is discussed, which involves a dynamic data-driven adaptive multi-scale simulation (DDDAMS) framework. A key module in this framework enhances the computational efficiency of the system-level simulation considering available data, computational resources, and model validity/credibility via dynamic switching of fidelity of component simulations and information gathering during the simulation execution over time. In this talk, a few case studies (i.e. M/M/1 service, smart manufacturing, unmanned aerial/ground vehicles) will be used to illustrate the above-mentioned concepts and facilitate discussions.",
+          "affiliation": "Purdue University",
+          "datetime_end": null,
+          "datetime_start": "2025-09-05T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Young-Jun Son"
+        },
+        {
+          "title": "Sensing in Airspace for Sequential O-D Aircraft Routing",
+          "annotations": {
+            "prerequisites": [
+              "Operations research",
+              "Probability and statistics"
+            ],
+            "related_concepts": [
+              "Aircraft routing",
+              "Wind dynamics",
+              "Optimization"
+            ],
+            "one_line_context": "This talk examines optimal and near-optimal aircraft sampling policies to leverage en-route aircraft as sensors for minimizing travel time and fuel burn.",
+            "ai_generated": true
+          },
+          "abstract": "Aircraft in today's National Aviation Systems (NASs) worldwide rely on wind predictions from the National Oceanic and Atmospheric Administration (NOAA) to calculate favorable paths. However, wind conditions are dynamic and the NOAA information becomes quickly outdated because it is based upon sparse sampling both in space and time. This leads to inefficient, slower, paths used in practice. A goal of the Federal Aviation Administration's (FAA) NextGen program is to use dynamic information to reduce inefficiencies. One such way to obtain high quality dynamic information and reduce inefficiency is to use en-route aircraft as 'sensors'. This raises a natural question, \"if a subset of aircraft can be used for sampling, how should aircraft be routed to collect information most useful to minimize costs for itself and other future aircraft?\" To answer this question, we begin with a stylized model of the aircraft routing problem, and capture the uniquely spatial and temporal correlations in wind dynamics. This allows us to model spatial and temporal correlation between the travel time along different paths, and formulate the travel time as a Brownian surface. Under this uncertainty structure, we answer two questions: (i) if a state-independent routing of paths to be sampled is desired, what is the optimal sampling policy? and (ii) if the paths to be sampled are to be chosen in real time according to flight schedules, what is a near-optimal sampling policy? We provide answers to these questions with provable guarantees. We also generate a comprehensive testbed from real-world flight data and computationally evaluate the performance of our sampling policies. Our testbed consists of seventeen origin-destination airport pairs, with five short-haul, seven medium-haul and five long-haul pairs. Our results show that collecting the right information and utilizing it to plan future aircraft routes could reduce a flight's travel time and associated fuel burn by 5% on average.",
+          "affiliation": "University of Illinois at Urbana-Champagne",
+          "datetime_end": null,
+          "datetime_start": "2025-04-24T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Lavanya Marala"
+        },
+        {
+          "title": "Cost-Sharing Transportation Systems",
+          "annotations": {
+            "prerequisites": [
+              "Transportation systems",
+              "Optimization"
+            ],
+            "related_concepts": [
+              "Ridesharing",
+              "Freight consolidation",
+              "Cost allocation"
+            ],
+            "one_line_context": "This talk discusses models for determining fair cost-sharing allocations in ridesharing and freight consolidation transportation systems.",
+            "ai_generated": true
+          },
+          "abstract": "A set of nascent industries focusing on cost-sharing transportation systems such as ridesharing/carsharing have recently emerged. These types of cost-sharing transportation systems are also being introduced in freight delivery through horizontal cooperation of their logistic systems to reduce costs and delay times. Horizontal cooperation achieved through pooling of freight transportation networks reduces total shipping costs, and alleviates the impact on traffic congestion. One major impediment for successful implementation of these types of transportation systems is the determination of the cost-share amount for each participant. The cost-sharing problem has largely been neglected in the literature and is the focus of this talk. One crucial component of a cost sharing transportation system is the allocation of costs and/or savings to each participant in the system. Without a model to allocate costs and/or savings to each participant in the system, there is no basis to allocate the costs in a fair manner to the participants, thus making it less of an incentive to participate. In this talk we give two examples of models, one for ridesharing and the other for freight consolidation, for determining the cost-share of each participant.",
+          "affiliation": "University of Southern California",
+          "datetime_end": null,
+          "datetime_start": "2025-03-28T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Maged Dessouky"
+        },
+        {
+          "title": "Let’s Have a Chat: Applying ChatGPT and Other Large Language Models to ISE",
+          "annotations": {
+            "prerequisites": [
+              "Basic understanding of industrial and systems engineering",
+              "Familiarity with artificial intelligence concepts"
+            ],
+            "related_concepts": [
+              "Large language models",
+              "Artificial intelligence in education",
+              "Operations research",
+              "Data science"
+            ],
+            "one_line_context": "This talk explores the practical applications, risks, and principles of utilizing large language models like ChatGPT within industrial and systems engineering.",
+            "ai_generated": true
+          },
+          "abstract": "Artificial intelligence large language models (LLMs) like ChatGPT can improve the efficiency of common language generation tasks. In this presentation, we draw upon emerging academic research to suggest LLMs’ industrial and systems engineering applications. Our demonstrations will showcase the immense capabilities and the significant risks involved in using these tools. Our session includes six specific practical principles to effectively and safely leverage LLMs. The session will also include commentary concerning the use of LLMs at the university level in terms of teaching and learning.",
+          "affiliation": null,
+          "datetime_end": null,
+          "datetime_start": "2025-03-23T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Joe Wilck"
+        },
+        {
+          "title": "Statistical Quality Control",
+          "annotations": {
+            "prerequisites": [
+              "Basic statistics",
+              "Statistical process control"
+            ],
+            "related_concepts": [
+              "Nonparametric statistics",
+              "Spatio-temporal process monitoring",
+              "Sequential learning",
+              "Quality assurance"
+            ],
+            "one_line_context": "This talk presents robust statistical process control methods designed to handle non-standard and correlated data streams.",
+            "ai_generated": true
+          },
+          "abstract": "Statistical process control (SPC) charts are powerful analytical tools for the online monitoring of data streams across diverse applications, including manufacturing, environmental monitoring, disease surveillance, and more. Traditional SPC charts are typically designed for scenarios where the in-control (IC) process observations are independent and identically distributed (i.i.d.) and follow a pre-specified parametric distribution. However, when these assumptions are violated, the reliability of such charts diminishes significantly. Over the past 25 years, my research in SPC has focused on advancing methodologies that remain robust and effective even when these traditional assumptions are invalid. Specifically, my research team has developed a range of innovative concepts and methods, including nonparametric SPC charts, dynamic screening systems (DySS) for monitoring dynamic processes, transparent sequential learning (TSL) approaches for correlated data, and spatio-temporal process monitoring techniques, among others. In this talk, I will present an intuitive overview of these developments, aiming to make the content accessible and engaging for a general audience.",
+          "affiliation": "University of Florida",
+          "datetime_end": null,
+          "datetime_start": "2024-12-11T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Peihua Qiu"
+        },
+        {
+          "title": "Exact Isospectral Algorithms for Stochastic Processes and PDEs",
+          "annotations": {
+            "prerequisites": [
+              "Probability theory",
+              "Stochastic processes",
+              "Partial differential equations"
+            ],
+            "related_concepts": [
+              "Operator theory",
+              "Mathematical finance",
+              "Random matrix theory",
+              "Numerical analysis"
+            ],
+            "one_line_context": "This talk introduces an isospectral framework that converts stochastic processes and PDEs into efficient discrete simulation models.",
+            "ai_generated": true
+          },
+          "abstract": "This talk presents a novel isospectral framework that transforms continuous-time stochastic processes and parabolic PDEs into exact, computationally efficient discrete models. Leveraging gateway and interweaving relations, we achieve precise simulation algorithms that bypass traditional approximation errors. We illustrate our algorithms with classical models in mathematical finance, such as the squared Bessel and CR processes, as well as their Dyson analogues prominent in random matrix theory. Their approach offers substantial efficiency gains, providing powerful tools for exact solutions in stochastic modeling and applied mathematics.",
+          "affiliation": "Cornell University",
+          "datetime_end": null,
+          "datetime_start": "2024-11-21T00:00:00",
+          "location": "Blacksburg, VA",
+          "series": "ISE Invited Seminar Series",
+          "speaker": "Pierre Patie"
+        }
+      ]
     }
   }
 }
